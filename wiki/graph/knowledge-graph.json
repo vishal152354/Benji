@@ -1,0 +1,2258 @@
+{
+  "version": "1.0.0",
+  "kind": "knowledge",
+  "project": {
+    "name": "Theory of Constraints (TOC): A First-Principles Wiki",
+    "languages": [
+      "markdown"
+    ],
+    "frameworks": [
+      "karpathy-wiki"
+    ],
+    "description": "Knowledge graph for Theory of Constraints (TOC): A First-Principles Wiki",
+    "analyzedAt": "2026-06-13T09:46:14.038289+00:00",
+    "gitCommitHash": ""
+  },
+  "nodes": [
+    {
+      "id": "article:01-the-core-idea",
+      "type": "article",
+      "name": "The Core Idea",
+      "filePath": "01-the-core-idea.md",
+      "summary": "**TOC in one word: Focus.**",
+      "tags": [
+        "core framework"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "02-the-five-focusing-steps"
+        ],
+        "category": "Core Framework",
+        "content": "# The Core Idea\n\n**TOC in one word: Focus.**\n\nThere is a famous story Goldratt tells: a gentile asked a Rabbi to teach him all of Judaism while standing on one leg. The Rabbi said: *\"Don't do unto others what you don't want done to you. That is all of Judaism. The rest is just derivatives.\"*\n\nCan we condense all of TOC into one sentence? Yes: **every system has exactly one constraint, and the performance of the entire system is governed by how well you manage that constraint.**\n\n### Why this is non-obvious\n\nPareto's 80/20 rule says 20% of elements drive 80% of outcomes — so far so obvious. But Pareto's rule only holds when elements are *independent*. In real organizations, there are dense *interdependencies* between components, plus *variability* at every step. These two forces together mean that the fraction of elements that truly govern performance collapses to almost nothing. In a typical organization, **0.1% of the elements dictate 99.9% of results.**\n\nThis gives a new and more radical meaning to *focus*: not just \"work on important things\" but \"work on the one thing that is the binding constraint on the whole system, and *only* on that thing.\"\n\n**The Cost World vs. The Throughput World**\n\nTraditional management lives in the *Cost World*: systems are viewed as a collection of independent parts, system cost = sum of part costs, so improve each part independently. This is intuitive but wrong.\n\nTOC operates in the *Throughput World*: systems are a chain of interdependent steps toward a goal, system performance = performance of the weakest link. Therefore *local optima ≠ global optima* — improving a non-bottleneck may make the system worse.\n\n> **Key Insight:** \"An hour lost on the bottleneck is an hour lost on the entire system. An hour gained on a non-bottleneck is a mirage.\"\n\n### Constraints and Non-Constraints\n\nThe most dangerous mistake: treating non-constraints the same as constraints. Here is why it is destructive:\n\n- For *constraints*: more output capacity = more system throughput. \"More is better\" holds.\n- For *non-constraints*: more output above a threshold = WIP buildup, chaos, cost. \"More is worse.\"\n\nNon-constraints have a *local optimum that does not equal the global optimum*. When you measure and reward local efficiency at non-constraints (a standard management reflex), you destroy global performance. You end up with: **the number one reason for not doing what should be done is doing what should not be done.**\n\n### The Goal\n\nEvery system must have a goal. For a for-profit company, Goldratt defines it plainly:\n\n> **Goal:** Make more money now *and* in the future.\n\nEverything else — quality, customer satisfaction, safety — is a *necessary condition*, not the goal itself. Confusing necessary conditions with the goal is a reliable way to destroy an organization.\n\n---\n\n---\n\n*See also: [[02-the-five-focusing-steps|The Five Focusing Steps]]*\n",
+        "backlinks": [
+          "article:02-the-five-focusing-steps"
+        ]
+      }
+    },
+    {
+      "id": "article:02-the-five-focusing-steps",
+      "type": "article",
+      "name": "The Five Focusing Steps",
+      "filePath": "02-the-five-focusing-steps.md",
+      "summary": "The operational algorithm of TOC. Apply in sequence, repeat as constraint shifts.",
+      "tags": [
+        "core framework"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "01-the-core-idea",
+          "03-throughput-accounting"
+        ],
+        "category": "Core Framework",
+        "content": "# The Five Focusing Steps\n\nThe operational algorithm of TOC. Apply in sequence, repeat as constraint shifts.\n\n```\nStep 1: IDENTIFY    — Find the system's constraint(s)\nStep 2: EXPLOIT     — Get the most out of the constraint with current resources\nStep 3: SUBORDINATE — Make everything else serve the constraint\nStep 4: ELEVATE     — If still not enough, increase constraint capacity\nStep 5: REPEAT      — When the constraint shifts, go back to Step 1\n           (WARNING: do not let inertia become the new constraint)\n```\n\n### Step 1: Identify\n\nThe constraint is whatever prevents the system from achieving more of its goal. Types of constraints:\n\n| Type | Description | Example |\n|------|-------------|---------|\n| **Physical** | A resource, machine, material, space | A single slow machine in a factory |\n| **Market** | Demand is less than capacity | Your plant can make 1000/day but market only wants 500 |\n| **Policy** | A rule or measure creating artificial limits | \"Minimum order size = 1000 units\" |\n| **Paradigm** | A belief that limits options | \"We can't charge more than competitors\" |\n\nPolicy and paradigm constraints are the most common and most neglected. Most organizations think they have a physical constraint when they actually have a policy constraint.\n\n### Step 2: Exploit\n\nBefore spending money to add capacity, extract maximum value from the current constraint. This is free performance. Examples:\n- Never let the bottleneck sit idle (no breaks without coverage, no starving from upstream)\n- Don't let the bottleneck process defective parts (quality inspection *before* the bottleneck, not after)\n- Don't run the bottleneck on low-margin products when high-margin products are available\n\n### Step 3: Subordinate\n\nThis is the hard step. It means every non-constraint resource must be managed *differently* from constraints. Specifically:\n- Non-bottlenecks should *not* be run at full utilization\n- They should be run at the *rate the bottleneck can absorb*\n- Some idle time at non-bottlenecks is *desirable and healthy*\n\nThis violates almost every local efficiency measure. It is the step most organizations refuse to take.\n\n### Step 4: Elevate\n\nIf after Exploit and Subordinate the constraint is still limiting the goal, *then* invest to increase its capacity. Buy another machine, hire staff, outsource, etc. This step is often the *last* resort in TOC — whereas in traditional management it is the *first* reflex.\n\n### Step 5: Repeat\n\nSolving one constraint shifts the system constraint to somewhere else. The process is never over. **Warning:** Do not let inertia become the constraint. When you solved the previous constraint, you created policies, measures, and habits optimized for that constraint. Those can become the new constraint even after the physical bottleneck shifts.\n\n---\n\n---\n\n*See also: [[01-the-core-idea|The Core Idea]], [[03-throughput-accounting|Throughput Accounting: T, I, OE]]*\n",
+        "backlinks": [
+          "article:01-the-core-idea",
+          "article:03-throughput-accounting"
+        ]
+      }
+    },
+    {
+      "id": "article:03-throughput-accounting",
+      "type": "article",
+      "name": "Throughput Accounting: T, I, OE",
+      "filePath": "03-throughput-accounting.md",
+      "summary": "Traditional cost accounting was designed in the early 20th century for a world where direct labor was the dominant cost. That world is gone, but the accounting system is still here, actively mislea...",
+      "tags": [
+        "core framework"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "02-the-five-focusing-steps",
+          "04-critical-chain-project-management"
+        ],
+        "category": "Core Framework",
+        "content": "# Throughput Accounting: T, I, OE\n\nTraditional cost accounting was designed in the early 20th century for a world where direct labor was the dominant cost. That world is gone, but the accounting system is still here, actively misleading decisions. TOC's alternative is **Throughput Accounting (TA)**.\n\n### The Three Metrics\n\n**T — Throughput:** Rate at which the system generates money through sales.\n\n```\nT = Revenue - Truly Variable Costs (TVC)\nTVC = raw materials, commissions, shipping — costs that truly vary per unit sold\n```\n\nNote: direct labor is *NOT* in TVC in most modern organizations. Labor is a fixed commitment. Treating it as variable is the root of many bad decisions (e.g., outsourcing decisions that look good on paper but destroy throughput).\n\n**I — Inventory / Investment:** All money the system invests in things it intends to sell.\n\n```\nI = raw materials + WIP + finished goods + equipment + buildings\n    (valued at TVC only — no labor or overhead added to inventory value)\n```\n\n**OE — Operating Expense:** All money spent to turn I into T.\n\n```\nOE = salaries + rent + utilities + depreciation + all overhead\n```\n\n### Goal Metrics Derived from T, I, OE\n\n```\nNet Profit    = T - OE\nROI           = (T - OE) / I\nProductivity  = T / OE\nInventory Turn = T / I\n```\n\n### The Priority Order\n\nTraditional accounting prioritizes cost reduction (cut OE). TOC prioritizes:\n\n1. **Increase T** (biggest leverage, theoretically unlimited upside)\n2. **Reduce I** (frees cash, reduces risk, often free performance improvement)\n3. **Reduce OE** (important but limited: you can't cut to zero)\n\nThis is a profound difference. A cost-world manager's first move when sales drop is to lay people off. A throughput-world manager's first move is to find more sales.\n\n### Cost World vs. Throughput World Decision Example\n\n| Decision | Cost World Says | Throughput World Says |\n|----------|----------------|----------------------|\n| Accept rush order at below-list price? | No — it hurts margin | Maybe — does it use non-bottleneck capacity? Then T increases at near-zero OE cost |\n| Run bottleneck overtime? | No — labor cost | Yes — each bottleneck hour = hours of T for the whole plant |\n| Reduce batch size? | No — efficiency drops | Yes — I drops, lead time drops, T responsiveness improves |\n| Use cheaper material? | Yes — TVC drops | Maybe — but if it causes bottleneck defects, T loss exceeds TVC savings |\n\n---\n\n---\n\n*See also: [[02-the-five-focusing-steps|The Five Focusing Steps]], [[04-critical-chain-project-management|Critical Chain Project Management]]*\n",
+        "backlinks": [
+          "article:02-the-five-focusing-steps",
+          "article:04-critical-chain-project-management"
+        ]
+      }
+    },
+    {
+      "id": "article:04-critical-chain-project-management",
+      "type": "article",
+      "name": "Critical Chain Project Management",
+      "filePath": "04-critical-chain-project-management.md",
+      "summary": "The application of TOC to projects. This is one of the most complete paradigm shifts in the handbook.",
+      "tags": [
+        "scheduling and manufacturing"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "03-throughput-accounting",
+          "05-drum-buffer-rope-manufacturing"
+        ],
+        "category": "Scheduling and Manufacturing",
+        "content": "# Critical Chain Project Management\n\nThe application of TOC to projects. This is one of the most complete paradigm shifts in the handbook.\n\n### Why Traditional Project Management Fails\n\nTraditional project management uses PERT/CPM (Program Evaluation and Review Technique / Critical Path Method), developed in 1957-1958. The method has fundamental flaws that compound in practice.\n\n**The 8 Structural Problems (single project):**\n\n1. **Variability + Convergence Points** — Paths merge. Statistical math shows merged path completion is always longer than the longest individual path. PERT ignores this.\n2. **High Variability on Non-Critical Paths** — A non-critical path with high variance can easily become critical. PERT ignores variance off the critical path.\n3. **Scheduling to Time, Not Completion** — Resources are given start dates based on expected prior task completion. When Task A finishes early, Task B waits until its scheduled start date. Early finishes are never leveraged.\n4. **Inflated Activity Duration Estimates** — Resources are measured on whether they hit their estimates. They therefore pad estimates to 90-95% confidence levels. If you finish early, you're told your estimate was inflated. If you finish late, you're penalized. Rational response: always pad, never report early finishes.\n5. **Early Consumption of Path Slack** — Non-critical paths have slack. PERT assigns this slack to early activities in the chain. Those activities then use it (\"work expands to fill the time available\" — Parkinson's Law), leaving none for later activities.\n6. **Resource Contention** — PERT assumes infinite capacity. Real resources are finite. A resource needed on two tasks at the same time creates delays PERT doesn't anticipate.\n7. **Resource Contention and Priority** — When multiple paths compete for the same resource, the order matters enormously. PERT provides no mechanism to determine optimal sequencing.\n8. **Variability + Convergence + Resource Contention combined** — All of the above compound each other non-linearly.\n\n**The 7 Structural Problems (multi-project):**\n\nMulti-project environments multiply the above with cross-project resource contention, project priority confusion, and the damage caused by multitasking.\n\n**The Three Behavioral Pathologies:**\n\nEvery resource in a traditional project environment learns three survival behaviors:\n\n1. **Student Syndrome** — Named by Goldratt for students who get a deadline extension and don't start until the last minute anyway. Resources don't start early even when they could. The expected start of any slack-having task is the *last possible moment*.\n\n2. **Sandbagging** — Holding completed work until closer to the due date to avoid: (a) having the next task estimate cut, (b) getting assigned more work, (c) being penalized if a later task shows the current task took \"too long.\"\n\n3. **Parkinson's Law** — Work expands to fill the time available. Even without sandbagging, if a resource finishes early, they tend to \"imp",
+        "backlinks": [
+          "article:03-throughput-accounting",
+          "article:05-drum-buffer-rope-manufacturing"
+        ]
+      }
+    },
+    {
+      "id": "article:05-drum-buffer-rope-manufacturing",
+      "type": "article",
+      "name": "Drum-Buffer-Rope (DBR) and Manufacturing",
+      "filePath": "05-drum-buffer-rope-manufacturing.md",
+      "summary": "DBR is TOC's production scheduling solution. It is the direct application of 5FS to factory floors.",
+      "tags": [
+        "scheduling and manufacturing"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "04-critical-chain-project-management",
+          "06-distribution-and-supply-chain"
+        ],
+        "category": "Scheduling and Manufacturing",
+        "content": "# Drum-Buffer-Rope (DBR) and Manufacturing\n\nDBR is TOC's production scheduling solution. It is the direct application of 5FS to factory floors.\n\n### The Mental Model\n\nImagine a line of Boy Scouts hiking in single file. The line stretches and breaks because scouts walk at different speeds. The solution: find the slowest scout (the constraint), put them at the front of the line, tie a rope between the scout at the back and the slowest scout (so the back can't get ahead), and use the rope length as the safety buffer. Now the line stays together.\n\nIn manufacturing:\n- **The Drum:** The constraint resource — sets the beat/pace for the whole factory\n- **The Rope:** The mechanism that ties material release at the front of the plant to the drum's schedule (prevents building WIP ahead of the bottleneck)\n- **The Buffer:** Protective inventory placed *just in front* of the bottleneck, sized to protect the drum from starvation due to upstream variability\n\n```\nRaw Material → [Non-Bottleneck Operations] → [BUFFER] → [DRUM/Bottleneck] → [Downstream Ops] → Shipping\n                      ↑                                        |\n                      └────────────────── ROPE ────────────────┘\n                      (Material release rate = Drum output rate)\n```\n\n### The Three Key Insights of DBR\n\n**1. Protect the Drum at all costs.** The bottleneck idle minute = a minute of system throughput lost forever. So place a time buffer (inventory) before it to absorb upstream variability. The buffer size is not about efficiency — it's about *insurance*.\n\n**2. Starve non-bottlenecks.** Deliberately limit the release rate of raw materials to match the drum's consumption rate. This feels wrong to efficiency-minded managers (\"why aren't we running these machines?\") but is correct: excess WIP before the bottleneck creates chaos, obscures priorities, increases lead time, and ties up cash.\n\n**3. Non-bottleneck utilization is *not* a meaningful metric.** A non-bottleneck working at 70% utilization may be doing exactly the right thing. A non-bottleneck at 95% utilization may be generating WIP that will sit for weeks because the bottleneck can't keep up.\n\n### OPT Nine Rules (Goldratt & Fox, 1986)\n\nThe precursor to DBR. These rules still represent the clearest statement of TOC's manufacturing logic:\n\n1. Balance *flow*, not capacity\n2. Utilization of a non-bottleneck resource is determined by a constraint of the system, not by its own potential\n3. Utilization and activation of a resource are not the same thing\n4. An hour lost at a bottleneck is an hour lost for the total system\n5. An hour saved at a non-bottleneck is a mirage\n6. Bottlenecks govern both throughput and inventories\n7. The transfer batch may not, and many times should not, equal the process batch\n8. The process batch should be variable, not fixed\n9. Schedules should be established by looking at all constraints simultaneously\n\nRules 4 and 5 together are the most violated rules in manufacturing. Rule 7 is the insight that ",
+        "backlinks": [
+          "article:04-critical-chain-project-management",
+          "article:06-distribution-and-supply-chain"
+        ]
+      }
+    },
+    {
+      "id": "article:06-distribution-and-supply-chain",
+      "type": "article",
+      "name": "Distribution and Supply Chain",
+      "filePath": "06-distribution-and-supply-chain.md",
+      "summary": "*(Chapters 11-12: Amir Schragenheim, Chad Smith & Carol Ptak)*",
+      "tags": [
+        "scheduling and manufacturing"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "05-drum-buffer-rope-manufacturing",
+          "07-performance-measures"
+        ],
+        "category": "Scheduling and Manufacturing",
+        "content": "# Distribution and Supply Chain\n\n*(Chapters 11-12: Amir Schragenheim, Chad Smith & Carol Ptak)*\n\nDistribution chains have their own distinct pathologies. The TOC solution here is one of the most counterintuitive in the entire framework.\n\n### The Distribution Problem: Why Traditional Systems Fail\n\n**The Natural Tendency for Push Behavior:**\nEvery manufacturer/distributor wants stock close to the consumer — at the retail shelf. This forces large inventories at each downstream location, each independently forecasted. The result:\n\n| Location | Demand Variability | Forecast Accuracy |\n|----------|--------------------|-------------------|\n| Single retail location | High (individual item) | Poor |\n| Regional warehouse (10 retailers) | Medium | Better |\n| Plant/Central Warehouse (all) | Low (aggregated) | Good |\n\n**The Four Fallacies of Forecasting (Amir Schragenheim):**\n\n1. **Fallacy of Disaggregation** — More disaggregated data = higher variability per element. 100 retail locations each ranging 10-25 units/day aggregate to 1000-2500 total, but the plant-level answer is 1650-1850. Forecasting at retail level is always more inaccurate.\n\n2. **Fallacy of the Mean** — Stocking to the average demand means stockouts ~50% of the time. To achieve 95% service level, you need average + 1.645 standard deviations. Very few managers understand standard deviations in operational context.\n\n3. **Fallacy of the Variance** — Even when averages and SDs are known, most ERP systems present only one number (the average), hiding the variance entirely.\n\n4. **Fallacy of Sudden Changes** — An article about cranberry juice preventing cancer (or causing it) can instantly collapse or spike demand for that SKU in ways no forecast can anticipate. The more volatile the market, the worse any forecast.\n\n**The Bullwhip Effect:** Small demand fluctuations at retail amplify into huge swings at the factory because each link in the push chain orders based on local forecasts + safety stock. Each link buffers independently, amplifying variability upstream. Result: simultaneous stockouts AND excess inventory at different nodes for the same SKU.\n\n### The TOC Distribution/Replenishment Solution\n\n*(TOCICO Dictionary definition): \"A pull distribution method that involves setting stock buffer sizes and then monitoring and replenishing inventory within a supply chain based on the actual consumption of the end user, rather than a forecast.\"*\n\n**Core Principle:** Aggregate inventory at the *highest level* (PWH/CWH), replenish downstream based on actual consumption, not forecast.\n\n**Six Implementation Steps (Chapter 11):**\n\n**Step 1: Aggregate Stock at PWH/CWH**\n\nKeep most inventory at the Plant Warehouse (PWH) / Central Warehouse (CWH). Local shops carry small buffers. The aggregation effect reduces total system inventory while improving availability everywhere.\n\nPush chain: large buffers at shops, small buffer at PWH\nPull chain: small buffers at shops, large buffer at PWH (Fig. 11-3)\n\nRegional Warehou",
+        "backlinks": [
+          "article:05-drum-buffer-rope-manufacturing",
+          "article:07-performance-measures"
+        ]
+      }
+    },
+    {
+      "id": "article:07-performance-measures",
+      "type": "article",
+      "name": "Performance Measures",
+      "filePath": "07-performance-measures.md",
+      "summary": "This is where TOC most directly attacks mainstream management. Every accounting methodology developed in the last 40 years — ABC, BSC, Lean Accounting — has been an attempt to fix a broken measurem...",
+      "tags": [
+        "measurement and improvement"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "06-distribution-and-supply-chain",
+          "08-thinking-processes"
+        ],
+        "category": "Measurement and Improvement",
+        "content": "# Performance Measures\n\nThis is where TOC most directly attacks mainstream management. Every accounting methodology developed in the last 40 years — ABC, BSC, Lean Accounting — has been an attempt to fix a broken measurement system. TOC's diagnosis: all of them treat symptoms. The root cause is the cost-world assumption that you can optimize systems by optimizing parts.\n\n### Why Traditional Accounting Is Broken\n\nCost accounting was designed for a world where direct labor dominated cost (pre-1950s). Today, labor is 10-15% of manufacturing cost; overhead is 60-70%. When you allocate that overhead using direct labor-hours, you get product cost numbers that are fiction.\n\nThe accounting profession knows this. Four alternatives have been proposed:\n\n| Method | Core Idea | Fatal Flaw |\n|--------|-----------|------------|\n| **Direct/Variable Costing** | Separate fixed and variable costs | Fixed costs are still allocated arbitrarily per period |\n| **Activity-Based Costing (ABC)** | Allocate costs to \"activities\" with drivers | Data collection nightmare; all costs assumed variable over time; focuses on cost reduction not T generation |\n| **Balanced Scorecard** | Four perspectives: financial, customers, processes, learning | 70% of orgs adopt; 90% of adopters fail to execute strategy; too many measures, no deconfliction |\n| **Lean Accounting** | Value streams instead of departments | Requires dedicated resources per stream (duplication of costs); still allocates common fixed costs |\n\n**Why all four fail the same way:** None identifies the constraint. Without knowing the constraint, there is no way to correctly evaluate any decision about product mix, investment, outsourcing, or quality improvement.\n\n> **Goldratt's critique:** \"Accounting has not adapted to the systems view. It still reports local performance as if local optima aggregate to global optima. They don't.\"\n\n**The Inventory-GAAP Paradox** — the most dangerous trap: When you reduce WIP and finished goods inventory (as TOC correctly demands), GAAP income *drops* temporarily. Why? Inventory carries fixed manufacturing overhead as an asset. Lower inventory = lower assets = fixed costs move to expense = lower reported income. A company doing the right thing gets punished by its own financial statements.\n\nThe Throughput income statement has the same net income *over the long run* as GAAP, but tracks reality much more accurately period-by-period. You can reconcile TA to GAAP with simple journal entries — keep internal reporting in TA, convert at period-end for external reporting.\n\n### The Three TOC Metrics\n\nEverything in TOC finance collapses to three numbers:\n\n```\nT  = Throughput     = Revenue − Totally Variable Costs (TVC)\n                     TVC = only costs with a 1:1 relationship to the unit\n                     (materials, sales commissions, shipping)\n                     NOT labor, NOT overhead\n\nI  = Inventory/     = All money the system has invested to turn into T\n     Investment       (raw mater",
+        "backlinks": [
+          "article:06-distribution-and-supply-chain",
+          "article:08-thinking-processes"
+        ]
+      }
+    },
+    {
+      "id": "article:08-thinking-processes",
+      "type": "article",
+      "name": "Thinking Processes (TP)",
+      "filePath": "08-thinking-processes.md",
+      "summary": "The Thinking Processes are TOC's most powerful and most underutilized tools. They are a suite of logic-based problem-solving and decision-making methods grounded in *cause-and-effect* reasoning.",
+      "tags": [
+        "measurement and improvement"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "07-performance-measures",
+          "09-continuous-improvement"
+        ],
+        "category": "Measurement and Improvement",
+        "content": "# Thinking Processes (TP)\n\nThe Thinking Processes are TOC's most powerful and most underutilized tools. They are a suite of logic-based problem-solving and decision-making methods grounded in *cause-and-effect* reasoning.\n\nDeveloped by Goldratt between 1989-1992, they answer the three strategic questions:\n- **What to change?** (Current Reality Tree)\n- **What to change to?** (Evaporating Cloud + Future Reality Tree)\n- **How to cause the change?** (Prerequisite Tree + Transition Tree)\n\n### The Foundation: Cause-and-Effect Logic\n\nEverything in TP is built on rigorous cause-and-effect (C&E) logic. The basic building block:\n\n```\nIF [Cause] THEN [Effect]\n```\n\nWritten in logic branches:\n```\n[Entity A] ──CAUSES──→ [Entity B]\n```\n\nMultiple causes use AND logic:\n```\n[Entity A]  ──┐\n               ├── AND ──→ [Entity C]\n[Entity B]  ──┘\n```\n\nThe discipline of making C&E explicit prevents the common management error of addressing symptoms instead of root causes.\n\n### Evaporating Cloud (EC) / Conflict Diagram\n\nThe EC is for resolving chronic conflicts — situations where two apparently correct positions seem irreconcilable.\n\n**Structure:**\n```\n[A: Common Objective]\n   ↑                ↑\n[B: Need/Condition]  [D: Opposite Condition]\n   ↑                ↑\n[C: Want/Action]    [D': Conflicting Action]\n         ↕ CONFLICT\n```\n\n**How to Read:**\n- In order to achieve A, we need B. In order to have B, we need C.\n- In order to achieve A, we also need D. In order to have D, we need D'.\n- C and D' conflict.\n\n**The Insight:** The conflict exists because of hidden assumptions connecting the arrows. Surface and challenge those assumptions. When you find an assumption that isn't universally true, you've found the **Injection** — the paradigm shift that dissolves the conflict rather than merely compromising.\n\n**Example: The Classic Manufacturing Conflict:**\n```\n[A: Make money]\n[B: Maximize throughput] → [C: Run all machines at full utilization]\n[D: Reduce operating costs] → [D': Never run machines idle]\nCONFLICT: C and D' cannot coexist in a finite-capacity system with variable demand\nINJECTION: \"Resource utilization ≠ system throughput\" — the TOC paradigm shift\n```\n\n### Current Reality Tree (CRT)\n\nMaps the current state of a system by connecting *Undesirable Effects (UDEs)* back to their root causes through C&E logic.\n\n```\nUDE 1  UDE 2  UDE 3  UDE 4  UDE 5\n  ↑      ↑      ↑      ↑      ↑\n[Mid-Level Effects]\n  ↑         ↑         ↑\n[Core Problem — THE root cause of most UDEs]\n```\n\n**Process:**\n1. List 5-10 UDEs you observe in the system\n2. For each pair of UDEs, ask: \"Does a common cause exist?\"\n3. Build upward until you find the core problem that causes most UDEs\n4. Validate: if the core problem were solved, would most UDEs disappear?\n\n**Key Gotcha:** UDEs are effects, not causes. The temptation to attack UDEs directly (symptoms) is the reason organizational problems recur. Find the core problem first.\n\n### Future Reality Tree (FRT)\n\nMaps the desired future state after injecti",
+        "backlinks": [
+          "article:07-performance-measures",
+          "article:09-continuous-improvement"
+        ]
+      }
+    },
+    {
+      "id": "article:09-continuous-improvement",
+      "type": "article",
+      "name": "Continuous Improvement, Auditing, and Holistic Implementation",
+      "filePath": "09-continuous-improvement.md",
+      "summary": "Most organizations already have a CI program. They have Lean, or Six Sigma, or a Balanced Scorecard, or a strategy refresh cycle. And they still fail at 60-80% rate. Chapter 15's opening insight: a...",
+      "tags": [
+        "measurement and improvement"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "08-thinking-processes",
+          "10-strategy-marketing-sales"
+        ],
+        "category": "Measurement and Improvement",
+        "content": "# Continuous Improvement, Auditing, and Holistic Implementation\n\nMost organizations already have a CI program. They have Lean, or Six Sigma, or a Balanced Scorecard, or a strategy refresh cycle. And they still fail at 60-80% rate. Chapter 15's opening insight: all CI methods share the same root problem — no reliable mechanism to distinguish *what must be improved* from *what can be improved*. Without that, improvement energy disperses into local optima, and the vicious cycle of failure and resistance perpetuates.\n\n### Why Most Change Initiatives Fail\n\n**Failure rates of major CI methods (Table 15-1):**\n\n| Change Initiative | Failure Rate | Top Reasons |\n|------------------|-------------|-------------|\n| TQM | 64-80% | Resistance, lack of top management support |\n| Six Sigma | 60%+ | Partial implementation, not linked to ROI, poor management support |\n| Lean | >50% | Poor business case, resistance, poor deployment |\n| Balanced Scorecard | 70% | N/A |\n| Business Process Reengineering | 55-70% | Resistance (associated with downsizing) |\n| Organizational Transformation | 70% | Resistance, lack of urgency, no top management support |\n| MRP/ERP | 51% | Data inaccuracy, resistance, lack of top management |\n| TOC | 0-15% | Lack of buy-in to three rule changes; not establishing \"how-to\" mechanics |\n\nThe only study reporting **0 failures**: Mabin & Balderstone (1999) — review of 100+ TOC cases worldwide.\n\nTwo causes dominate every failure study: \"resistance to change\" and \"lack of top management support.\" These are almost always presented as causes. TOC identifies them as *consequences* of a vicious cycle:\n\n```\nHigh failure rate\n    ↓\nLower expectations for future changes\n    ↓\nLess full support and resources for change initiatives\n    ↓\nHigher probability of failure (self-fulfilling)\n    ↓ [back to top]\n```\n\nBreaking this cycle requires solutions that are reliably quantifiable, win-win, and credibly achievable.\n\n**Three types of change impact:**\n- **Type 1:** Measurable improvement (the goal)\n- **Type 2:** No measurable change (within noise) — the cost is wasted resources\n- **Type 3:** Measurable decay — the most damaging type; triggers the vicious cycle\n\n**Three types of auditing:**\n- **Compliance auditing:** Is the organization doing what it should be doing?\n- **Performance auditing:** Is the organization performing as well as expected?\n- **Potential auditing:** Is the organization doing as well as it *could* be doing? (The highest value type — almost never done)\n\n### POOGI: Process of Ongoing Improvement\n\nThe Goal's subtitle: *\"A Process of Ongoing Improvement.\"* Not \"optimize your bottleneck\" — POOGI. The distinction is crucial. Making money is an outcome. POOGI is a *capability* — the ability to keep improving indefinitely, faster than the environment degrades.\n\nThree requirements for POOGI:\n1. **Focusing mechanism** — identify what must be improved now vs. what can be improved\n2. **Decision-support mechanism** — judge the system-wide impact of local",
+        "backlinks": [
+          "article:08-thinking-processes",
+          "article:10-strategy-marketing-sales"
+        ]
+      }
+    },
+    {
+      "id": "article:10-strategy-marketing-sales",
+      "type": "article",
+      "name": "Strategy, Marketing, and Sales",
+      "filePath": "10-strategy-marketing-sales.md",
+      "summary": "When TOC is well-implemented in operations, the physical constraint shifts to the market. This happens faster than expected — companies find they have excess capacity they didn't know they had. Now...",
+      "tags": [
+        "strategy and application"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "09-continuous-improvement",
+          "11-toc-in-services"
+        ],
+        "category": "Strategy and Application",
+        "content": "# Strategy, Marketing, and Sales\n\n### The Market Constraint\n\nWhen TOC is well-implemented in operations, the physical constraint shifts to the market. This happens faster than expected — companies find they have excess capacity they didn't know they had. Now the constraint is: *not enough customers*.\n\nThe good news: improved operations give you a *decisive competitive edge*. The bad news: most sales organizations don't know how to exploit it.\n\nTraditional sales focuses on: \"What can our product do for you?\" TOC-based sales focuses on: \"What is *your* significant unmet need, and can *our* edge satisfy it to an extent no competitor can?\"\n\n### The Mafia Offer\n\nCoined by Goldratt, a Mafia Offer is a value proposition *so good, the customer can't refuse it* — and so tied to your specific capabilities that competitors can't copy it.\n\n**Characteristics of a True Mafia Offer:**\n- Addresses a *significant* need the customer has\n- The customer *knows* they have this need (not something you're inventing)\n- You can satisfy it to an extent no competitor currently can\n- Rejecting it would be irrational for the customer\n\n**Example (Custom Label Printer):**\n- Customer pain: Stockout on custom labels causes production line stoppages\n- Traditional offer: \"Our printer is fast and cheap\"\n- Mafia Offer: \"We guarantee 24-hour delivery on any label reorder, and we hold your label specifications on file. Stockout risk = 0.\"\n- The gap: printer speed matters only at the margin; stockout avoidance matters enormously\n\n**The Mafia Offer Development Process:**\n1. Map the customer's system (not just their need for your product)\n2. Identify the UDEs *in their environment*\n3. Find the core conflict causing those UDEs\n4. Design an offer that injects directly into their core conflict\n5. Test: *Would it be irrational for them to refuse this?*\n\n**Psychology of Delivering a Mafia Offer:**\nBuilt on Goldratt's Layers of Resistance framework (see §12):\n1. Agree on the Problem (their UDE)\n2. Agree on the Direction of the Solution\n3. Agree the Solution Solves the Problem\n4. Agree on the Details\n5. Close\n\n### TOC Strategy: What Differentiates a TOC Strategy?\n\n**Three Goals/Necessary Conditions of Any Strategy:**\n1. **Protect the goal now** — maintain current performance while transitioning\n2. **Grow the goal** — exponential improvement, not marginal\n3. **Sustain the growth** — the system becomes self-reinforcing\n\n**The Five Focusing Steps as Strategy:**\nMost strategy frameworks analyze the *current* constraint and recommend exploiting it. TOC's 5FS sequence — identify, exploit, subordinate, elevate, repeat — *is* a complete strategic algorithm. Strategy = *the plan for managing the system's constraint over time*.\n\n**The Red Curve vs. Green Curve:**\n- *Red curve*: exponential financial growth (revenue, profit)\n- *Green curve*: stability, operational resilience, organizational health\n\nA company needs both. Achieving the red curve at the expense of the green curve creates fragility. Achieving",
+        "backlinks": [
+          "article:09-continuous-improvement",
+          "article:11-toc-in-services"
+        ]
+      }
+    },
+    {
+      "id": "article:11-toc-in-services",
+      "type": "article",
+      "name": "TOC in Services",
+      "filePath": "11-toc-in-services.md",
+      "summary": "Services represent 80-95% of the global workforce. Yet service management lags manufacturing by decades in applying rigorous management methods — the gap is wide, and so is the potential.",
+      "tags": [
+        "strategy and application"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "10-strategy-marketing-sales",
+          "12-toc-in-complex-environments"
+        ],
+        "category": "Strategy and Application",
+        "content": "# TOC in Services\n\nServices represent 80-95% of the global workforce. Yet service management lags manufacturing by decades in applying rigorous management methods — the gap is wide, and so is the potential.\n\n### Services Management (Chapter 28 — Ronen and Pass)\n\n#### What Makes Services Management Distinctive\n\n| Service Characteristic | Implication for TOC |\n|------------------------|---------------------|\n| Outcome is non-physical | Constraint is often invisible; can't walk the floor |\n| High variance across organizations | No generic practices the way V/A/T plant types exist |\n| Customer is part of the process | Process variation is externally driven, harder to control |\n| Cannot be stored as inventory | Cannot buffer against demand spikes via pre-production |\n| WIP is often non-physical (software, claims, applications) | Difficult to see, count, and manage |\n| Many nonprofit organizations | Goal is ambiguous — must be explicitly defined |\n| Mostly fixed costs | Decision errors are expensive; costing and pricing critical |\n| High IT dependency | IT development is always a permanent bottleneck |\n| Bottlenecks are hard to detect | Invisible, especially with virtual WIP |\n\n#### Why TOC Has Struggled in Services\n\nSeven specific reasons:\n1. **Language barrier**: \"batch size,\" \"load,\" \"throughput,\" \"buffer\" sound manufacturing-specific — though every concept applies equally in service contexts\n2. **No quick wins in operations**: DBR in manufacturing produces visible, fast improvements; service constraints are harder to find and interventions subtler\n3. **WIP harder to manage**: service WIP is virtual (code in development, insurance claims, loan applications, court cases)\n4. **No RM/FG success stories**: no dramatic raw-material-to-finished-goods narrative; no *Goal*-equivalent case for banking or healthcare until recently\n5. **Bottlenecks are invisible**: especially in services where WIP is non-physical\n6. **No body of knowledge (BOK)**: TOCICO BOK has focused almost entirely on production, logistics, and CCPM\n7. **Nonprofit goal ambiguity**: without a clear goal, the first focusing step cannot be completed\n\n#### The Seven Focusing Steps for Services\n\nPass and Ronen (2003) add two preliminary steps to the standard 5FS — critical because the goal is not always obvious and performance measures are not self-evident in services:\n\n1. **State the goal of the organization** — for nonprofits, this alone is a major deliverable\n2. **Define global performance measures** — compass for monitoring progress toward the goal\n3. Identify the system constraints\n4. Decide how to exploit the system constraints\n5. Subordinate everything else to the constraints and above decisions\n6. Elevate the system's constraints\n7. If a constraint has been broken, go back to Step 3. Warning: Do not let inertia become the constraint.\n\n#### Permanent Bottlenecks in Service Organizations\n\nThe overarching constraint for most service organizations is the **market constraint** — revenue gove",
+        "backlinks": [
+          "article:10-strategy-marketing-sales",
+          "article:12-toc-in-complex-environments"
+        ]
+      }
+    },
+    {
+      "id": "article:12-toc-in-complex-environments",
+      "type": "article",
+      "name": "TOC in Complex Environments",
+      "filePath": "12-toc-in-complex-environments.md",
+      "summary": "Most TOC books deal with a single plant, a single project, a single supply chain. But what happens when you have thousands of employees, dozens of products, multiple sites, and the constraint is no...",
+      "tags": [
+        "strategy and application"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "11-toc-in-services",
+          "13-implementation-change-management"
+        ],
+        "category": "Strategy and Application",
+        "content": "# TOC in Complex Environments\n\n### TOC in Complex Organizations (Chapter 33)\n\nMost TOC books deal with a single plant, a single project, a single supply chain. But what happens when you have thousands of employees, dozens of products, multiple sites, and the constraint is not a machine but a policy or a mindset? Holt and Boyd's answer: TOC still applies, but you need a richer framework to navigate the chaos.\n\n**Four levels of organizational complexity (by TOC complexity, not headcount):**\n\n| Level | Definition | TOC Approach |\n|-------|-----------|--------------|\n| **Simple** | One TOC tool solves it — DBR or CCPM in isolation | Apply the relevant single solution |\n| **Complicated** | 2+ TOC tools needed and must interrelate | Integrate tools; manage handoffs |\n| **Complex** | Many independent-yet-interdependent elements each needing individual TOC implementation responding to ever-changing demands | Full S&T tree, TDD common measure, sequenced process management |\n| **Chaotic** | Lacks rudimentary flow structure; unpredictable | No generic TOC solution; must first build structure |\n\n**The 13 UDEs of complex organizations:** experts are perpetually overloaded; required resources are unavailable when needed; work flows to less-qualified people; needless delays proliferate; promised content is not achieved; the organization can't respond quickly to opportunities; mismatch between what customers want and what resources are doing; expensive resources idle while others are swamped; promises made without confidence in delivery; the organization is unsure of its own delivery capability; marketing makes promises operations cannot keep; random successes cannot be replicated; tarnished reputation compounds all of the above.\n\nAll 13 trace back to one Core Conflict:\n\n> **A** (successful company) → **B** (continuous growth) → **D** (continually acquire additional capability)\n> **A** (successful company) → **C** (stable operations) → **D'** (avoid disruptions to current capability)\n> **D** conflicts with **D'**\n\nKey assumptions (Table 33-1):\n- A→B: market expects continuous growth\n- A→C: customers require predictable, reliable response\n- B→D: resources cannot perform above maximum capacity; new capability requires acquisition\n- C→D': continuous problems arise from aligning many interactive elements\n- D↔D': every added resource/capability results in disruptions, delays, and increased risk\n\n**Injections (Table 33-2):** grow at the rate *we* choose; always deliver on promises; use resources effectively; offices and departments can easily support each other; maintain an effective balance of stability and growth.\n\n> **Breakthrough injection:** everyone with significant impact on Throughput is measured by the *same simple measure* — TDD.\n\n**Five categories of activities per resource:**\n\n| Category | What it is | Linked to |\n|----------|-----------|-----------|\n| Day-to-day production | Current T | Current Throughput |\n| Project activities | Future T | Tomorrow's Thr",
+        "backlinks": [
+          "article:11-toc-in-services",
+          "article:13-implementation-change-management"
+        ]
+      }
+    },
+    {
+      "id": "article:13-implementation-change-management",
+      "type": "article",
+      "name": "Implementation and Change Management",
+      "filePath": "13-implementation-change-management.md",
+      "summary": "Goldratt identified that any significant change faces resistance that follows a predictable pattern. Understanding the layers allows you to address each before moving to the next.",
+      "tags": [
+        "strategy and application"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "12-toc-in-complex-environments",
+          "14-glossary"
+        ],
+        "category": "Strategy and Application",
+        "content": "# Implementation and Change Management\n\n### The Layers of Resistance (Buy-In Process)\n\nGoldratt identified that any significant change faces resistance that follows a predictable pattern. Understanding the layers allows you to address each before moving to the next.\n\n**The 10 Layers of Resistance:**\n\n| Layer | Statement | What It Means |\n|-------|-----------|---------------|\n| 0 | \"There is no problem\" | Denial that a problem exists |\n| 1 | \"That's not the real problem\" | Disagreement on problem definition |\n| 2 | \"The problem is out of my control\" | Abdication of responsibility |\n| 3 | \"Your solution won't work\" | Disagreement on direction |\n| 4 | \"Your solution has negative consequences\" | Legitimate concerns about side effects |\n| 5 | \"Yes, but...\" | Solution has negative ramifications |\n| 6 | \"We can't implement it\" | Disagreement on logistics |\n| 7 | \"We disagree on the details\" | Fine-grained implementation disputes |\n| 8 | \"The solution holds risk\" | Fear of failure |\n| 9 | Social/psychological barriers | \"What will my peers think?\" |\n\n**The Buy-In Process:** Don't try to overcome resistance by force. Address each layer in sequence. **You cannot move to Layer N+1 until Layer N is resolved.** Trying to skip layers is why most TOC implementations fail.\n\n**Sense of Ownership:** True buy-in = the person who will implement the change feels ownership of the solution. The best way to achieve this is through the Socratic method — ask questions that lead people to discover the solution themselves, rather than telling them the answer.\n\n### The Uptake Problem: Why TOC Doesn't Spread Faster\n\nRob Newbold's analysis (Ch. 5) identifies three root causes for slow TOC adoption:\n\n1. **No Urgency to Change** — Organizations in pain adopt TOC. Organizations doing well don't feel the need. TOC requires acknowledging that current methods are fundamentally wrong, which is uncomfortable.\n\n2. **The Silver Bullet Fallacy** — People look for simple tools they can add to existing practices. TOC requires *replacing* paradigms, not adding tools on top of existing broken systems.\n\n3. **Negative Branches** — Every TOC implementation creates winners and losers. People who built careers on the old paradigm (cost accounting, local efficiency, detailed scheduling) resist because TOC devalues their expertise.\n\n**The CORE (Cycle of Results) Framework:**\nInstead of fighting resistance, build a virtuous cycle:\n1. Get results quickly (pick a winnable, visible battle)\n2. Let results generate belief\n3. Let belief reduce resistance\n4. Let reduced resistance enable the next implementation\n5. Repeat, expanding scope\n\n### Holistic TOC Implementation\n\nPartial TOC implementations often fail or produce suboptimal results. The reason: TOC is a system, and implementing one part without the others creates conflicts with existing measures and policies.\n\n**The X-Y Syndrome:** Implementing TOC in manufacturing (Y) without changing accounting measures (X) creates a situation where the TOC system",
+        "backlinks": [
+          "article:12-toc-in-complex-environments",
+          "article:14-glossary"
+        ]
+      }
+    },
+    {
+      "id": "article:14-glossary",
+      "type": "article",
+      "name": "Glossary of Key Terms",
+      "filePath": "14-glossary.md",
+      "summary": "| Term | Definition | |------|------------| | **Bottleneck** | A resource whose capacity is less than or equal to the demand placed on it. Older TOC term; now replaced by \"constraint\" to avoid impl...",
+      "tags": [
+        "reference"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "13-implementation-change-management",
+          "15-common-mistakes-gotchas"
+        ],
+        "category": "Reference",
+        "content": "# Glossary of Key Terms\n\n| Term | Definition |\n|------|------------|\n| **Bottleneck** | A resource whose capacity is less than or equal to the demand placed on it. Older TOC term; now replaced by \"constraint\" to avoid implying the constraint is always a machine. |\n| **Buffer** | A strategic reserve of time, inventory, or capacity placed to protect the system constraint from variability. NOT padding in individual estimates. |\n| **Buffer Management** | The system of monitoring buffer consumption rates to drive priorities and management attention. Three zones: Green (OK), Yellow (watch), Red (act). |\n| **Capacity Constraint Resource (CCR)** | A resource that, if not properly managed, will become a bottleneck. Has capacity close to demand. |\n| **Critical Chain (CC)** | The longest chain of task AND resource dependencies in a project network. Analogous to the Critical Path but including resource constraints. |\n| **Current Reality Tree (CRT)** | A TP tool mapping C&E relationships between current Undesirable Effects back to the core problem. |\n| **Decisive Competitive Edge (DCE)** | A capability your company has that satisfies a significant market need to an extent no significant competitor can match. |\n| **Drum** | The bottleneck resource in a DBR system that sets the pace for the entire production line. |\n| **Dynamic Buffer Management (DBM)** | The ongoing process of adjusting buffer sizes based on observed consumption patterns. Buffers too often in green zone are reduced; buffers too often in red zone are increased. |\n| **Evaporating Cloud (EC)** | A TP conflict-resolution tool. Maps a chronic conflict to its underlying assumptions, then challenges those assumptions to find injections. |\n| **Feeding Buffer (FB)** | In CCPM, a buffer protecting the Critical Chain at each point where a non-CC path merges into it. |\n| **Injection** | A paradigm-breaking solution that dissolves a chronic conflict without compromise. An injection challenges a hidden assumption in the conflict. |\n| **Inventory (I)** | In TA, all money the system has invested in things it intends to sell. Valued at TVC only — no labor or overhead added. |\n| **Make-to-Availability (MTA)** | TOC's approach to MTS. Focus on availability rather than inventory minimization. Use dynamic buffer management to set and adjust stock levels. |\n| **Mafia Offer** | A value proposition so compelling that a rational customer cannot refuse it, tied to capabilities no competitor can replicate. |\n| **Necessary Condition (NC)** | A condition that must be satisfied for a goal to be achieved. Not the goal itself, but required for its achievement. |\n| **Negative Branch Reservation (NBR)** | In TP, an identified unintended negative consequence of a proposed injection. Must be addressed before the injection is implemented. |\n| **Operating Expense (OE)** | In TA, all money spent to convert Inventory into Throughput. Includes all overhead, salaries, utilities. |\n| **POOGI** | Process of Ongoing Improvement. TOC's ex",
+        "backlinks": [
+          "article:13-implementation-change-management",
+          "article:15-common-mistakes-gotchas"
+        ]
+      }
+    },
+    {
+      "id": "article:15-common-mistakes-gotchas",
+      "type": "article",
+      "name": "Common Mistakes and Gotchas",
+      "filePath": "15-common-mistakes-gotchas.md",
+      "summary": "These are the places where smart people most commonly get TOC wrong.",
+      "tags": [
+        "reference"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "14-glossary",
+          "16-goldratt-reading-roadmap"
+        ],
+        "category": "Reference",
+        "content": "# Common Mistakes and Gotchas\n\nThese are the places where smart people most commonly get TOC wrong.\n\n### Mistake 1: Identifying the Wrong Constraint\n\n**The trap:** Assuming the constraint is where the queue forms. Queues form *before* the constraint, but they also form before bottlenecks *caused by policy*.\n\n**Example:** A hospital has long patient wait times. The visible queue is in the waiting room. Managers add waiting room capacity. Result: no improvement. The actual constraint is discharge approval, which is backed up because the attending physician is not available before 2pm.\n\n**Fix:** Use CRT to trace UDEs (long waits, poor throughput) back to their root cause before assuming you've identified the constraint.\n\n### Mistake 2: Elevating Before Exploiting and Subordinating\n\n**The trap:** The first reaction to a bottleneck is to buy more capacity. This is often unnecessary and expensive.\n\n**Rule of thumb:** Before spending a dollar to elevate, ask: \"Is the bottleneck fully utilized on the right work? Is everything else subordinated to it?\" Most constraints have 20-40% capacity available if exploitation and subordination are done properly.\n\n### Mistake 3: Implementing CCPM Without Removing Local Task Metrics\n\n**The trap:** Implementing CC scheduling while still measuring resources on individual task completion dates. Resources will still sandbag and engage in student syndrome — the system is unchanged.\n\n**Fix:** When implementing CCPM, simultaneously remove individual task due dates as performance metrics. Measure only project buffer consumption and project delivery. This is politically difficult but non-negotiable.\n\n### Mistake 4: Setting Buffer Size Without Understanding Variability\n\n**The trap:** Using the \"50% rule\" mechanically for all projects. This ignores:\n- Projects with very high variability (R&D, first-of-kind) need larger buffers\n- Projects with well-understood, repetitive tasks can use smaller buffers\n- Multi-project environments need scheduling buffers that account for cross-project resource contention\n\n**Fix:** Use buffer sizing as an adaptive process. Start with 50%, observe buffer consumption patterns, adjust based on experience.\n\n### Mistake 5: Confusing the Goal with Necessary Conditions\n\n**The trap:** \"Our goal is customer satisfaction / quality / safety / employee wellbeing.\" These are *necessary conditions* for long-term success, not goals.\n\n**Why it matters:** When you optimize for a necessary condition instead of the goal, you sub-optimize. A hospital that optimizes for patient satisfaction (NC) may give patients everything they ask for, including unnecessary treatments, destroying the system financially. The goal is *good health outcomes at sustainable cost* — patient satisfaction is a NC.\n\n### Mistake 6: Applying TOC Tools in Isolation\n\n**The trap:** Implementing DBR without changing accounting measures (overhead absorption incentivizes overproduction). Or implementing CCPM without addressing the multi-project portfol",
+        "backlinks": [
+          "article:14-glossary",
+          "article:16-goldratt-reading-roadmap"
+        ]
+      }
+    },
+    {
+      "id": "article:16-goldratt-reading-roadmap",
+      "type": "article",
+      "name": "Goldratt Reading Roadmap",
+      "filePath": "16-goldratt-reading-roadmap.md",
+      "summary": "Read in this order for the most coherent progression. Goldratt used a Socratic, novel-based format to teach — the books are genuinely readable.",
+      "tags": [
+        "reference"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "15-common-mistakes-gotchas"
+        ],
+        "category": "Reference",
+        "content": "# Goldratt Reading Roadmap\n\nRead in this order for the most coherent progression. Goldratt used a Socratic, novel-based format to teach — the books are genuinely readable.\n\n**Foundation (Start Here):**\n1. **The Goal** (Goldratt & Cox, 1984) — The original. Manufacturing setting. Introduces 5FS, DBR, T/I/OE, and Throughput Accounting through an engaging novel. Read this first, no exceptions.\n2. **The Race** (Goldratt & Fox, 1986) — Companion to The Goal. Explains the conceptual framework more directly.\n\n**Project Management:**\n3. **Critical Chain** (Goldratt, 1997) — CC project management in novel form. Read after The Goal.\n\n**Distribution & Strategy:**\n4. **It's Not Luck** (Goldratt, 1994) — Distribution solutions, the Mafia Offer, and the Thinking Processes in a narrative format.\n\n**Advanced TP and Supply Chain:**\n5. **Necessary but Not Sufficient** (Goldratt, Schragenheim & Ptak, 2000) — Enterprise software and supply chain.\n\n**Comprehensive Reference:**\n6. **Theory of Constraints Handbook** (Cox & Schleier, 2010) — The book this wiki is based on. 38 chapters by 44 experts. Use as a reference after understanding the foundations.\n\n**By the Goldratt Institute:**\n- *Goldratt Satellite Program* — Eight 3-hour video sessions covering: Operations, Finance, PM, Distribution, Marketing/Sales, Managing People, and Strategy\n- *Goldratt Webcast Series* — CC Project Management and MTS-to-MTA\n\n---\n\n## Appendix: Quick-Reference Decision Trees\n\n### \"Where is my constraint?\" Decision Tree\n\n```\nIs throughput less than market demand?\n├── YES: Physical or policy constraint\n│   ├── Is there a resource always backed up with work?\n│   │   ├── YES: Physical bottleneck → Apply 5FS + DBR\n│   │   └── NO: Policy constraint → Apply TP (CRT → EC → FRT)\n└── NO: Market constraint\n    ├── Do you have a decisive competitive edge?\n    │   ├── YES: Apply sales flow concepts + Mafia Offer\n    │   └── NO: Develop edge using S&T tree\n```\n\n### \"Which TP tool do I need?\" Decision Tree\n\n```\nWhat is the question?\n├── \"What's wrong?\" → Current Reality Tree (CRT)\n├── \"Why is this conflict chronic?\" → Evaporating Cloud (EC)\n├── \"Will my solution work?\" → Future Reality Tree (FRT)\n├── \"How do I get from here to there?\" → Prerequisite Tree (PRT)\n├── \"What exactly do I do next?\" → Transition Tree (TT)\n└── \"What is the full strategy to transform?\" → Strategy & Tactics Tree (S&T)\n```\n\n### Buffer Management Quick Reference\n\n```\nBuffer Status  │ Action Required                          │ Urgency\n───────────────┼──────────────────────────────────────────┼─────────\nGreen (0-33%)  │ None. Normal operation.                  │ Low\nYellow (33-66%)│ Prepare contingency. Alert upstream.     │ Medium\nRed (66-100%)  │ Execute contingency. Escalate.           │ HIGH\nEmpty/Broken   │ Emergency. All hands on deck.            │ CRITICAL\n```\n\n---\n\n*This wiki was synthesized from the Theory of Constraints Handbook (2010), a 38-chapter, 1147-page reference work by 44 contributors, edited by James F. Cox III and ",
+        "backlinks": [
+          "article:15-common-mistakes-gotchas"
+        ]
+      }
+    },
+    {
+      "id": "article:TOC_Wiki",
+      "type": "article",
+      "name": "Theory of Constraints (TOC): A First-Principles Wiki",
+      "filePath": "TOC_Wiki.md",
+      "summary": "1. [The Core Idea](#1-the-core-idea) 2. [The Five Focusing Steps](#2-the-five-focusing-steps) 3. [Throughput Accounting: T, I, OE](#3-throughput-accounting-t-i-oe) 4. [Critical Chain Project Manage...",
+      "tags": [],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [],
+        "content": "# Theory of Constraints (TOC): A First-Principles Wiki\n\n> *\"Tell me how you measure me and I will tell you how I will behave.\"* — Eliyahu M. Goldratt\n\n> Based on: *Theory of Constraints Handbook*, ed. James F. Cox III & John G. Schleier, Jr. (McGraw-Hill, 2010)  \n> Introduction by Dr. Eliyahu M. Goldratt, author of *The Goal*  \n> 38 chapters, 44 authors, 1147 pages\n\n---\n\n## Table of Contents\n\n1. [The Core Idea](#1-the-core-idea)\n2. [The Five Focusing Steps](#2-the-five-focusing-steps)\n3. [Throughput Accounting: T, I, OE](#3-throughput-accounting-t-i-oe)\n4. [Critical Chain Project Management](#4-critical-chain-project-management)\n5. [Drum-Buffer-Rope (DBR) and Manufacturing](#5-drum-buffer-rope-dbr-and-manufacturing)\n6. [Distribution and Supply Chain](#6-distribution-and-supply-chain)\n7. [Performance Measures](#7-performance-measures)\n8. [Thinking Processes (TP)](#8-thinking-processes-tp)\n9. [Continuous Improvement, Auditing, and Holistic Implementation](#9-continuous-improvement-auditing-and-holistic-implementation)\n10. [Strategy, Marketing, and Sales](#10-strategy-marketing-and-sales)\n11. [TOC in Services](#11-toc-in-services)\n12. [TOC in Complex Environments](#12-toc-in-complex-environments)\n13. [Implementation and Change Management](#13-implementation-and-change-management)\n14. [Glossary of Key Terms](#14-glossary-of-key-terms)\n15. [Common Mistakes and Gotchas](#15-common-mistakes-and-gotchas)\n16. [Goldratt Reading Roadmap](#16-goldratt-reading-roadmap)\n\n---\n\n## 1. The Core Idea\n\n**TOC in one word: Focus.**\n\nThere is a famous story Goldratt tells: a gentile asked a Rabbi to teach him all of Judaism while standing on one leg. The Rabbi said: *\"Don't do unto others what you don't want done to you. That is all of Judaism. The rest is just derivatives.\"*\n\nCan we condense all of TOC into one sentence? Yes: **every system has exactly one constraint, and the performance of the entire system is governed by how well you manage that constraint.**\n\n### Why this is non-obvious\n\nPareto's 80/20 rule says 20% of elements drive 80% of outcomes — so far so obvious. But Pareto's rule only holds when elements are *independent*. In real organizations, there are dense *interdependencies* between components, plus *variability* at every step. These two forces together mean that the fraction of elements that truly govern performance collapses to almost nothing. In a typical organization, **0.1% of the elements dictate 99.9% of results.**\n\nThis gives a new and more radical meaning to *focus*: not just \"work on important things\" but \"work on the one thing that is the binding constraint on the whole system, and *only* on that thing.\"\n\n**The Cost World vs. The Throughput World**\n\nTraditional management lives in the *Cost World*: systems are viewed as a collection of independent parts, system cost = sum of part costs, so improve each part independently. This is intuitive but wrong.\n\nTOC operates in the *Throughput World*: systems are a chain of interdependent steps toward",
+        "backlinks": []
+      }
+    },
+    {
+      "id": "topic:core-framework",
+      "type": "topic",
+      "name": "Core Framework",
+      "summary": "Category from index: Core Framework (3 articles)",
+      "tags": [
+        "category"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "topic:scheduling-and-manufacturing",
+      "type": "topic",
+      "name": "Scheduling and Manufacturing",
+      "summary": "Category from index: Scheduling and Manufacturing (3 articles)",
+      "tags": [
+        "category"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "topic:measurement-and-improvement",
+      "type": "topic",
+      "name": "Measurement and Improvement",
+      "summary": "Category from index: Measurement and Improvement (3 articles)",
+      "tags": [
+        "category"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "topic:strategy-and-application",
+      "type": "topic",
+      "name": "Strategy and Application",
+      "summary": "Category from index: Strategy and Application (4 articles)",
+      "tags": [
+        "category"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "topic:reference",
+      "type": "topic",
+      "name": "Reference",
+      "summary": "Category from index: Reference (3 articles)",
+      "tags": [
+        "category"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:eliyahu-goldratt",
+      "type": "entity",
+      "name": "Eliyahu M. Goldratt",
+      "summary": "Israeli physicist turned management consultant (1947–2011), creator of Theory of Constraints and author of The Goal and related business novels.",
+      "tags": [
+        "entity",
+        "person",
+        "toc-founder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:throughput-accounting",
+      "type": "entity",
+      "name": "Throughput Accounting (TA)",
+      "summary": "TOC's alternative financial accounting model using T (Throughput), I (Inventory/Investment), and OE (Operating Expense) instead of traditional cost accounting.",
+      "tags": [
+        "entity",
+        "methodology",
+        "accounting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:drum-buffer-rope",
+      "type": "entity",
+      "name": "Drum-Buffer-Rope (DBR)",
+      "summary": "TOC's scheduling system for manufacturing where the constraint (Drum) sets pace, a time buffer protects the Drum, and the Rope limits WIP release.",
+      "tags": [
+        "entity",
+        "methodology",
+        "manufacturing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:simplified-dbr",
+      "type": "entity",
+      "name": "Simplified DBR (S-DBR)",
+      "summary": "A variant of DBR used when the market is the constraint; uses the shipping date as the drum instead of a physical resource.",
+      "tags": [
+        "entity",
+        "methodology",
+        "manufacturing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:critical-chain",
+      "type": "entity",
+      "name": "Critical Chain",
+      "summary": "The longest sequence of resource-dependent tasks in a project; the constraint in CCPM, always at least as long as the Critical Path.",
+      "tags": [
+        "entity",
+        "methodology",
+        "project-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:critical-path",
+      "type": "entity",
+      "name": "Critical Path",
+      "summary": "Traditional project scheduling concept — the longest sequence of tasks based on duration alone, without considering resource contention.",
+      "tags": [
+        "entity",
+        "methodology",
+        "project-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:current-reality-tree",
+      "type": "entity",
+      "name": "Current Reality Tree (CRT)",
+      "summary": "A Thinking Process tool that maps cause-and-effect chains backward from Undesirable Effects to identify one or two core problems driving most UDEs.",
+      "tags": [
+        "entity",
+        "tool",
+        "thinking-processes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:evaporating-cloud",
+      "type": "entity",
+      "name": "Evaporating Cloud (EC)",
+      "summary": "A Thinking Process tool (also called Conflict Resolution Diagram) that resolves chronic conflicts by exposing hidden assumptions that make two legitimate needs appear mutually exclusive.",
+      "tags": [
+        "entity",
+        "tool",
+        "thinking-processes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:future-reality-tree",
+      "type": "entity",
+      "name": "Future Reality Tree (FRT)",
+      "summary": "A Thinking Process tool that validates a proposed solution by tracing whether it eliminates UDEs and whether it introduces new negative branches.",
+      "tags": [
+        "entity",
+        "tool",
+        "thinking-processes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:prerequisite-tree",
+      "type": "entity",
+      "name": "Prerequisite Tree (PRT)",
+      "summary": "A Thinking Process tool used when a goal is known but the path is unclear; maps obstacles and intermediate objectives needed to overcome each obstacle.",
+      "tags": [
+        "entity",
+        "tool",
+        "thinking-processes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:transition-tree",
+      "type": "entity",
+      "name": "Transition Tree (TT)",
+      "summary": "The most detailed Thinking Process tool; produces a step-by-step action plan from current state to desired future state.",
+      "tags": [
+        "entity",
+        "tool",
+        "thinking-processes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:strategy-and-tactics-tree",
+      "type": "entity",
+      "name": "Strategy and Tactics Tree (S&T)",
+      "summary": "Goldratt's organizational-level application of the Thinking Processes; a structured tree of Whys and Hows used for enterprise strategy deployment.",
+      "tags": [
+        "entity",
+        "tool",
+        "thinking-processes",
+        "strategy"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:mrp",
+      "type": "entity",
+      "name": "Material Requirements Planning (MRP / ERP)",
+      "summary": "Traditional push-based manufacturing scheduling system that releases materials based on forecasts, typically generating large WIP; contrasted unfavorably with DBR's pull approach.",
+      "tags": [
+        "entity",
+        "methodology",
+        "manufacturing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:lean-jit",
+      "type": "entity",
+      "name": "Lean / Just-In-Time (JIT)",
+      "summary": "Manufacturing philosophy focused on waste elimination using pull signals such as kanban; compared and contrasted with DBR in TOC literature.",
+      "tags": [
+        "entity",
+        "methodology",
+        "manufacturing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:six-sigma",
+      "type": "entity",
+      "name": "Six Sigma",
+      "summary": "Quality methodology focused on reducing process variation everywhere; contrasted with TOC's focused constraint leverage approach.",
+      "tags": [
+        "entity",
+        "methodology",
+        "quality"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:tls",
+      "type": "entity",
+      "name": "TLS (TOC + Lean + Six Sigma)",
+      "summary": "An integrated improvement approach: TOC identifies the constraint and leverage point, Lean eliminates waste at the constraint, Six Sigma reduces variation at the constraint.",
+      "tags": [
+        "entity",
+        "methodology",
+        "combined-approach"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:vendor-managed-inventory",
+      "type": "entity",
+      "name": "Vendor-Managed Inventory (VMI)",
+      "summary": "A supply chain arrangement where the supplier manages stock at the customer location; aligns incentives and reduces the bullwhip effect; supported by TOC's replenishment model.",
+      "tags": [
+        "entity",
+        "methodology",
+        "supply-chain"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:pareto-principle",
+      "type": "entity",
+      "name": "Pareto Principle (80/20 Rule)",
+      "summary": "The observation that 20% of elements drive 80% of outcomes; TOC argues this ratio collapses further (to ~0.1%/99.9%) in interdependent systems, justifying extreme focus on the constraint.",
+      "tags": [
+        "entity",
+        "concept",
+        "statistics"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:buffer-management",
+      "type": "entity",
+      "name": "Buffer Management",
+      "summary": "TOC's system for monitoring and acting on time-buffer consumption using green/yellow/red zones; applies to CCPM project buffers, DBR production buffers, and distribution inventory buffers.",
+      "tags": [
+        "entity",
+        "tool",
+        "scheduling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:viable-vision",
+      "type": "entity",
+      "name": "Viable Vision",
+      "summary": "Goldratt's strategic concept: within four years, transform a company so its annual profit equals its current annual sales, achieved by dramatically growing T while holding I and OE flat.",
+      "tags": [
+        "entity",
+        "concept",
+        "strategy"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:01-cost-world-vs-throughput-world",
+      "type": "claim",
+      "name": "Cost World vs. Throughput World paradigm shift",
+      "summary": "The Cost World treats organizations as sums of independent parts (optimize each part = optimize the whole), while the Throughput World treats them as chains where system performance equals the weakest link — making local optima actively harmful to global performance.",
+      "tags": [
+        "claim",
+        "core-framework",
+        "paradigm"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:01-bottleneck-hour-is-system-hour",
+      "type": "claim",
+      "name": "Bottleneck hour lost = system hour lost",
+      "summary": "An hour lost on the bottleneck is an hour lost for the entire system; an hour saved on a non-bottleneck produces no real gain — it only creates idle time or WIP accumulation.",
+      "tags": [
+        "claim",
+        "core-framework",
+        "constraint-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:01-goal-is-money-not-quality",
+      "type": "claim",
+      "name": "Profit is the goal; quality and safety are necessary conditions",
+      "summary": "For a for-profit company, the goal is to make more money now and in the future. Quality, customer satisfaction, and safety are necessary conditions for achieving the goal, not the goal itself.",
+      "tags": [
+        "claim",
+        "core-framework",
+        "strategy"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:02-policy-paradigm-constraints-most-neglected",
+      "type": "claim",
+      "name": "Policy and paradigm constraints are the most common and most neglected",
+      "summary": "While physical bottlenecks are visible, the most prevalent and impactful constraints are policy (artificial rules) and paradigm (limiting beliefs) — yet these receive the least attention in traditional management.",
+      "tags": [
+        "claim",
+        "core-framework",
+        "constraint-types"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:02-idle-time-at-non-bottlenecks-is-desirable",
+      "type": "claim",
+      "name": "Idle time at non-bottlenecks is systemically desirable",
+      "summary": "Under subordination (Step 3), non-constraints should run only as fast as the bottleneck can absorb — making some idle time at non-bottlenecks not only acceptable but necessary for system health, in direct conflict with traditional efficiency metrics.",
+      "tags": [
+        "claim",
+        "core-framework",
+        "scheduling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:02-inertia-as-constraint",
+      "type": "claim",
+      "name": "Inertia can become the new constraint after physical constraint shifts",
+      "summary": "When a physical bottleneck is resolved, the policies, measures, and habits formed around it can persist and become the next binding constraint — the primary risk in Step 5 of the Five Focusing Steps.",
+      "tags": [
+        "claim",
+        "core-framework",
+        "change-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:03-direct-labor-not-truly-variable",
+      "type": "claim",
+      "name": "Direct labor is not a truly variable cost in most modern organizations",
+      "summary": "Throughput Accounting excludes direct labor from Truly Variable Costs because in most modern organizations labor cannot be instantly hired or fired with output volume, making it a fixed OE rather than a variable cost.",
+      "tags": [
+        "claim",
+        "accounting",
+        "throughput-accounting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:03-t-increase-has-unlimited-leverage",
+      "type": "claim",
+      "name": "Increasing Throughput has theoretically unlimited leverage",
+      "summary": "TOC prioritizes growing T above reducing I or OE because cost cutting has a floor (zero) while revenue generation is theoretically unlimited, fundamentally reordering management priorities.",
+      "tags": [
+        "claim",
+        "accounting",
+        "strategy"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:04-student-syndrome-defeats-safety-time",
+      "type": "claim",
+      "name": "Student syndrome and Parkinson's Law jointly destroy project schedule safety",
+      "summary": "Student syndrome causes workers to delay starting until deadline pressure mounts; Parkinson's Law then ensures any available time is fully consumed — together they guarantee that individually padded task estimates provide zero net protection to project completion dates.",
+      "tags": [
+        "claim",
+        "project-management",
+        "ccpm"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:04-critical-chain-longer-than-critical-path",
+      "type": "claim",
+      "name": "Critical Chain is always at least as long as Critical Path",
+      "summary": "Because Critical Chain accounts for resource contention in addition to task duration, it is almost always longer than the Critical Path — meaning traditional critical-path-based schedules systematically underestimate true project duration.",
+      "tags": [
+        "claim",
+        "project-management",
+        "ccpm"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:05-dbr-reduces-wip-50-to-80-percent",
+      "type": "claim",
+      "name": "DBR implementation typically reduces WIP by 50-80%",
+      "summary": "By releasing materials only as fast as the constraint can absorb them (the Rope), DBR dramatically reduces work-in-process inventory — typically by 50 to 80% — which in turn compresses lead times and improves on-time delivery.",
+      "tags": [
+        "claim",
+        "manufacturing",
+        "dbr"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:06-bullwhip-root-cause-is-forecast-batching",
+      "type": "claim",
+      "name": "The Bullwhip Effect is caused by forecast-based batch ordering, not demand volatility",
+      "summary": "Small actual demand variations at retail are amplified into large order swings upstream because each tier orders based on forecasts and uses batch quantities; replacing this with actual-consumption-based frequent replenishment eliminates the bullwhip.",
+      "tags": [
+        "claim",
+        "supply-chain",
+        "distribution"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:06-distribution-paradox-overstock-and-stockout-simultaneous",
+      "type": "claim",
+      "name": "Local-consumption replenishment causes simultaneous overstock and stockout",
+      "summary": "When replenishment decisions are made based on local store consumption, variability causes stock to accumulate at the central warehouse while individual stores run out — both waste conditions occur at the same time across the same supply chain.",
+      "tags": [
+        "claim",
+        "supply-chain",
+        "distribution"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:07-local-measures-drive-global-dysfunction",
+      "type": "claim",
+      "name": "Standard local performance measures systematically create global dysfunction",
+      "summary": "Measures like machine utilization, labor efficiency, and local inventory turns incentivize behavior (full-speed non-constraint production, large batches) that improves departmental scores while degrading overall system throughput, lead time, and customer service.",
+      "tags": [
+        "claim",
+        "performance-measures",
+        "measurement"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:07-throughput-per-constraint-unit-best-local-measure",
+      "type": "claim",
+      "name": "Throughput per Constraint Unit (T/CU) is the optimal local decision metric",
+      "summary": "When choosing between products or orders, ranking by Throughput per unit of the constraint's time (T/CU) maximizes global system throughput — the single local measure that aligns departmental decisions with the global goal.",
+      "tags": [
+        "claim",
+        "performance-measures",
+        "measurement"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:08-one-two-core-problems-cause-most-udes",
+      "type": "claim",
+      "name": "One or two core problems typically cause 70%+ of all Undesirable Effects",
+      "summary": "The Current Reality Tree consistently reveals that the vast majority of observed organizational problems (UDEs) trace back to one or two root causes, reinforcing TOC's focus principle at the diagnostic level.",
+      "tags": [
+        "claim",
+        "thinking-processes",
+        "diagnosis"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:09-top-management-commitment-required-for-subordination",
+      "type": "claim",
+      "name": "Subordination step always fails without top management commitment",
+      "summary": "Step 3 of the Five Focusing Steps (Subordinate) requires non-constraint departments to accept idle time and reduced efficiency metrics — this will never happen without active top management commitment to override local efficiency measures.",
+      "tags": [
+        "claim",
+        "implementation",
+        "change-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:09-tls-combined-approach",
+      "type": "claim",
+      "name": "TOC, Lean, and Six Sigma are complementary when sequenced correctly",
+      "summary": "Used together as TLS: TOC identifies the constraint and leverage point, Lean eliminates waste at and near the constraint, Six Sigma reduces variation at the constraint — each methodology compensates for the others' blind spots.",
+      "tags": [
+        "claim",
+        "implementation",
+        "continuous-improvement"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:the-goal",
+      "type": "entity",
+      "name": "The Goal",
+      "summary": "Goldratt's 1984 founding business novel that introduces TOC concepts including the bottleneck, Throughput Accounting, and the Five Focusing Steps through the story of Alex Rogo.",
+      "tags": [
+        "entity",
+        "book",
+        "primary-source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:its-not-luck",
+      "type": "entity",
+      "name": "It's Not Luck",
+      "summary": "1994 sequel to The Goal in which Alex Rogo applies Thinking Process tools (CRT, EC, FRT) to a strategic marketing problem and introduces the Mafia Offer concept.",
+      "tags": [
+        "entity",
+        "book",
+        "primary-source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:critical-chain-book",
+      "type": "entity",
+      "name": "Critical Chain (book)",
+      "summary": "Goldratt's 1997 business novel applying TOC to project management; introduces CCPM, Student Syndrome, and Parkinson's Law in the project context.",
+      "tags": [
+        "entity",
+        "book",
+        "primary-source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:the-race",
+      "type": "entity",
+      "name": "The Race",
+      "summary": "1986 companion book to The Goal that explains Drum-Buffer-Rope more systematically.",
+      "tags": [
+        "entity",
+        "book",
+        "primary-source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:necessary-but-not-sufficient",
+      "type": "entity",
+      "name": "Necessary But Not Sufficient",
+      "summary": "Goldratt's 2000 business novel applying TOC to ERP/IT implementations, demonstrating that technology alone does not solve business problems.",
+      "tags": [
+        "entity",
+        "book",
+        "primary-source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:the-choice",
+      "type": "entity",
+      "name": "The Choice",
+      "summary": "Goldratt's 2008 philosophical work on clarity, logic, and problem-solving, co-written with his daughter Efrat Goldratt-Ashlag.",
+      "tags": [
+        "entity",
+        "book",
+        "primary-source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:toc-handbook",
+      "type": "entity",
+      "name": "Theory of Constraints Handbook",
+      "summary": "Comprehensive 2010 academic reference edited by James F. Cox III and John G. Schleier Jr., containing 38 chapters by 44 authors across 1147 pages.",
+      "tags": [
+        "entity",
+        "book",
+        "academic-reference"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:velocity-book",
+      "type": "entity",
+      "name": "Velocity",
+      "summary": "Business novel by Goldratt and Smith applying TOC to government and large programs.",
+      "tags": [
+        "entity",
+        "book",
+        "primary-source"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:goldratt-consulting",
+      "type": "entity",
+      "name": "Goldratt Consulting",
+      "summary": "Training and implementation arm of TOC (formerly the Goldratt Institute), offering certification programs in TOC.",
+      "tags": [
+        "entity",
+        "organization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:efrat-goldratt-ashlag",
+      "type": "entity",
+      "name": "Efrat Goldratt-Ashlag",
+      "summary": "Goldratt's daughter and co-author of The Choice (2008).",
+      "tags": [
+        "entity",
+        "person"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:james-cox",
+      "type": "entity",
+      "name": "James F. Cox III",
+      "summary": "Co-editor of the Theory of Constraints Handbook (2010), the comprehensive academic reference for TOC.",
+      "tags": [
+        "entity",
+        "person",
+        "academic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:john-schleier",
+      "type": "entity",
+      "name": "John G. Schleier Jr.",
+      "summary": "Co-editor of the Theory of Constraints Handbook (2010), the comprehensive academic reference for TOC.",
+      "tags": [
+        "entity",
+        "person",
+        "academic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:alex-rogo",
+      "type": "entity",
+      "name": "Alex Rogo",
+      "summary": "Fictional protagonist of The Goal and It's Not Luck who discovers and applies TOC to save his factory and later to strategic marketing problems.",
+      "tags": [
+        "entity",
+        "fictional-character"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:decisive-competitive-edge",
+      "type": "entity",
+      "name": "Decisive Competitive Edge (DCE)",
+      "summary": "The unique offering that distinguishes a company from competitors, derived from the TOC strategy process of identifying and relieving the customer's constraint.",
+      "tags": [
+        "entity",
+        "methodology",
+        "strategy"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:st-tree",
+      "type": "entity",
+      "name": "Strategy and Tactics Tree (S&T Tree)",
+      "summary": "A structured deployment tool for TOC initiatives that shows the 'why' and 'how' at each organizational level, used to roll out TOC across a sales organization or enterprise.",
+      "tags": [
+        "entity",
+        "tool",
+        "thinking-processes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:fever-chart",
+      "type": "entity",
+      "name": "Fever Chart",
+      "summary": "A visualization tool in multi-project CCPM environments that displays buffer penetration status of all active projects simultaneously.",
+      "tags": [
+        "entity",
+        "tool",
+        "project-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:student-syndrome",
+      "type": "entity",
+      "name": "Student Syndrome",
+      "summary": "The tendency to delay starting work until the last possible moment, referenced in Critical Chain as a key cause of project delays and buffer waste.",
+      "tags": [
+        "entity",
+        "concept",
+        "project-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:parkinsons-law",
+      "type": "entity",
+      "name": "Parkinson's Law",
+      "summary": "The observation that work expands to fill the time allotted for it, referenced in the CCPM context as a reason why individual task safety time is wasted.",
+      "tags": [
+        "entity",
+        "concept",
+        "project-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:10-strategy-marketing-sales:viable-vision-4-year-profit",
+      "type": "claim",
+      "name": "Viable Vision: Profit Equals Current Sales in 4 Years",
+      "summary": "Goldratt's Viable Vision asserts that within 4 years a company can generate annual profit equal to its current annual sales by applying a TOC-based offering strategy.",
+      "tags": [
+        "claim",
+        "strategy",
+        "performance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:10-strategy-marketing-sales:mafia-offer-uses-non-bottleneck-capacity",
+      "type": "claim",
+      "name": "Mafia Offer Structural Advantage Is Non-Bottleneck Capacity",
+      "summary": "The Mafia Offer works because it exploits the supplier's non-bottleneck capacity (near-zero marginal cost), making it economically attractive for the supplier and structurally impossible for competitors to match without reorganizing their operations.",
+      "tags": [
+        "claim",
+        "strategy",
+        "manufacturing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:10-strategy-marketing-sales:toc-rejects-cost-plus-pricing",
+      "type": "claim",
+      "name": "TOC Rejects Cost-Plus Pricing in Favor of Value-Based Pricing",
+      "summary": "TOC's pricing strategy prices at the value delivered to the customer relative to their next-best alternative, explicitly rejecting cost-plus pricing as the relevant framework.",
+      "tags": [
+        "claim",
+        "strategy",
+        "throughput-accounting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:11-toc-in-services:healthcare-throughput-increase",
+      "type": "claim",
+      "name": "TOC in Hospitals: 25–40% Throughput Increase Without New Resources",
+      "summary": "Hospitals applying TOC reported 25–40% increases in patient throughput without adding resources by shifting focus from bed occupancy to patient flow and identifying the true bottleneck (typically the discharge process).",
+      "tags": [
+        "claim",
+        "services",
+        "performance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:11-toc-in-services:service-constraint-is-policy-not-resource",
+      "type": "claim",
+      "name": "Service Constraints Are Often Policy, Not Physical Resources",
+      "summary": "In service environments, the bottleneck is frequently a policy or process step (e.g., credit review, discharge process, assessment frequency) rather than a physical resource, mirroring the broader TOC insight about policy constraints.",
+      "tags": [
+        "claim",
+        "services",
+        "constraint-identification"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:12-toc-in-complex-environments:government-30-40-percent-reduction",
+      "type": "claim",
+      "name": "Government/Military TOC: 30–40% Program Duration Reduction",
+      "summary": "Pentagon application of TOC to acquisition programs, treating the approval/review process as the constraint and using buffer management for milestone management, reported 30–40% reductions in program duration.",
+      "tags": [
+        "claim",
+        "complex-environments",
+        "performance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:12-toc-in-complex-environments:pipeline-management-drum-resource",
+      "type": "claim",
+      "name": "Multi-Project: Do Not Start Until the Drum Resource Has Capacity",
+      "summary": "In multi-project environments, the correct scheduling policy is to not start a new project until the drum resource (the most loaded resource across all active projects) has available capacity, preventing resource contention.",
+      "tags": [
+        "claim",
+        "complex-environments",
+        "project-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:13-implementation-change-management:buy-in-not-authority",
+      "type": "claim",
+      "name": "TOC Change Requires Intrinsic Buy-In, Not Authority",
+      "summary": "Successful TOC implementation requires that people change because they themselves decide to, not because of top-down authority; the buy-in process must start from understanding and agreement.",
+      "tags": [
+        "claim",
+        "change-management",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:13-implementation-change-management:culture-change-2-3-years",
+      "type": "claim",
+      "name": "TOC Culture Change Takes at Least 2–3 Years",
+      "summary": "Effective TOC implementation requires a change agent who is patient, as culture change takes a minimum of 2–3 years regardless of the speed of operational improvements.",
+      "tags": [
+        "claim",
+        "change-management",
+        "implementation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:15-common-mistakes-gotchas:30-50-percent-from-exploit-subordinate",
+      "type": "claim",
+      "name": "30–50% More Throughput Available Before Elevation",
+      "summary": "Organizations typically can achieve 30–50% more throughput simply through exploiting and subordinating the constraint, before any capacity expansion (elevation) is required.",
+      "tags": [
+        "claim",
+        "five-focusing-steps",
+        "performance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:15-common-mistakes-gotchas:policy-constraint-harder-than-physical",
+      "type": "claim",
+      "name": "Policy Constraints Are Harder to Fix Than Physical Bottlenecks",
+      "summary": "Most organizations believe their constraint is physical, but the real constraint is typically a policy or paradigm; physical bottlenecks are easy to resolve while policy constraints require culture change.",
+      "tags": [
+        "claim",
+        "constraint-identification",
+        "change-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:15-common-mistakes-gotchas:inertia-becomes-constraint",
+      "type": "claim",
+      "name": "After Solving a Constraint, Organizational Inertia Becomes the New Constraint",
+      "summary": "The most violated rule in TOC practice (Step 5's warning) is that after elevating the current constraint, the organization's own policies from the previous era become the new binding constraint through inertia.",
+      "tags": [
+        "claim",
+        "five-focusing-steps",
+        "change-management"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "article:01-the-core-idea",
+      "target": "article:02-the-five-focusing-steps",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:02-the-five-focusing-steps",
+      "target": "article:01-the-core-idea",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:02-the-five-focusing-steps",
+      "target": "article:03-throughput-accounting",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:03-throughput-accounting",
+      "target": "article:02-the-five-focusing-steps",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:03-throughput-accounting",
+      "target": "article:04-critical-chain-project-management",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:04-critical-chain-project-management",
+      "target": "article:03-throughput-accounting",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:04-critical-chain-project-management",
+      "target": "article:05-drum-buffer-rope-manufacturing",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:05-drum-buffer-rope-manufacturing",
+      "target": "article:04-critical-chain-project-management",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:05-drum-buffer-rope-manufacturing",
+      "target": "article:06-distribution-and-supply-chain",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:06-distribution-and-supply-chain",
+      "target": "article:05-drum-buffer-rope-manufacturing",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:06-distribution-and-supply-chain",
+      "target": "article:07-performance-measures",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:07-performance-measures",
+      "target": "article:06-distribution-and-supply-chain",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:07-performance-measures",
+      "target": "article:08-thinking-processes",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:08-thinking-processes",
+      "target": "article:07-performance-measures",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:08-thinking-processes",
+      "target": "article:09-continuous-improvement",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:09-continuous-improvement",
+      "target": "article:08-thinking-processes",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:09-continuous-improvement",
+      "target": "article:10-strategy-marketing-sales",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:10-strategy-marketing-sales",
+      "target": "article:09-continuous-improvement",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:10-strategy-marketing-sales",
+      "target": "article:11-toc-in-services",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:11-toc-in-services",
+      "target": "article:10-strategy-marketing-sales",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:11-toc-in-services",
+      "target": "article:12-toc-in-complex-environments",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:12-toc-in-complex-environments",
+      "target": "article:11-toc-in-services",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:12-toc-in-complex-environments",
+      "target": "article:13-implementation-change-management",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:13-implementation-change-management",
+      "target": "article:12-toc-in-complex-environments",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:13-implementation-change-management",
+      "target": "article:14-glossary",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:14-glossary",
+      "target": "article:13-implementation-change-management",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:14-glossary",
+      "target": "article:15-common-mistakes-gotchas",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:15-common-mistakes-gotchas",
+      "target": "article:14-glossary",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:15-common-mistakes-gotchas",
+      "target": "article:16-goldratt-reading-roadmap",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:16-goldratt-reading-roadmap",
+      "target": "article:15-common-mistakes-gotchas",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:01-the-core-idea",
+      "target": "topic:core-framework",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:02-the-five-focusing-steps",
+      "target": "topic:core-framework",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:03-throughput-accounting",
+      "target": "topic:core-framework",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:04-critical-chain-project-management",
+      "target": "topic:scheduling-and-manufacturing",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:05-drum-buffer-rope-manufacturing",
+      "target": "topic:scheduling-and-manufacturing",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:06-distribution-and-supply-chain",
+      "target": "topic:scheduling-and-manufacturing",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:07-performance-measures",
+      "target": "topic:measurement-and-improvement",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:08-thinking-processes",
+      "target": "topic:measurement-and-improvement",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:09-continuous-improvement",
+      "target": "topic:measurement-and-improvement",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:10-strategy-marketing-sales",
+      "target": "topic:strategy-and-application",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:11-toc-in-services",
+      "target": "topic:strategy-and-application",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:12-toc-in-complex-environments",
+      "target": "topic:strategy-and-application",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:13-implementation-change-management",
+      "target": "topic:strategy-and-application",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:14-glossary",
+      "target": "topic:reference",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:15-common-mistakes-gotchas",
+      "target": "topic:reference",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:16-goldratt-reading-roadmap",
+      "target": "topic:reference",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:03-throughput-accounting",
+      "target": "article:01-the-core-idea",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Throughput Accounting operationalizes the Throughput World paradigm introduced in The Core Idea by providing concrete financial metrics (T, I, OE) that replace Cost World accounting."
+    },
+    {
+      "source": "article:03-throughput-accounting",
+      "target": "article:07-performance-measures",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "The T/I/OE framework from Throughput Accounting is the direct foundation for the performance measures hierarchy described in article 07, including T/CU as the best local measure."
+    },
+    {
+      "source": "article:07-performance-measures",
+      "target": "article:01-the-core-idea",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "The performance measures article applies the Core Idea's Throughput World thinking to measurement design, demonstrating how dysfunctional local measures stem from Cost World assumptions."
+    },
+    {
+      "source": "article:05-drum-buffer-rope-manufacturing",
+      "target": "article:02-the-five-focusing-steps",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "DBR is the operational implementation of the Five Focusing Steps in manufacturing: the Drum is the exploited constraint, the Rope enacts subordination, and the Buffer protects the constraint."
+    },
+    {
+      "source": "article:04-critical-chain-project-management",
+      "target": "article:02-the-five-focusing-steps",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "CCPM applies the Five Focusing Steps to project environments: the critical chain is the constraint (Step 1), aggregated buffers exploit it (Step 2), and project sequencing subordinates all other work (Step 3)."
+    },
+    {
+      "source": "article:06-distribution-and-supply-chain",
+      "target": "article:02-the-five-focusing-steps",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "The distribution solution applies the Five Focusing Steps to supply chains: the central warehouse buffer is the constraint to exploit, and frequent actual-consumption replenishment is the subordination mechanism."
+    },
+    {
+      "source": "article:04-critical-chain-project-management",
+      "target": "article:05-drum-buffer-rope-manufacturing",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "CCPM's buffer management system (green/yellow/red zones, project and feeding buffers) is directly analogous to DBR's buffer management; the two articles share the same underlying buffer logic applied to different domains."
+    },
+    {
+      "source": "article:08-thinking-processes",
+      "target": "article:01-the-core-idea",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "The Thinking Processes provide the logical diagnostic tools to identify and verify constraints; the CRT operationalizes the Core Idea that one or two root causes drive most system problems."
+    },
+    {
+      "source": "article:08-thinking-processes",
+      "target": "article:02-the-five-focusing-steps",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "The Thinking Processes answer the three questions implicit in the Five Focusing Steps: what to change (CRT answers Step 1), what to change to (EC+FRT answer Step 2-4), and how to cause the change (PRT+TT answer Step 5)."
+    },
+    {
+      "source": "article:09-continuous-improvement",
+      "target": "article:02-the-five-focusing-steps",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The continuous improvement article is essentially the recurring application of the Five Focusing Steps cycle; it makes explicit that TOC is not a one-time project but the indefinite repetition of Steps 1-5."
+    },
+    {
+      "source": "article:09-continuous-improvement",
+      "target": "article:08-thinking-processes",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "The auditing framework in article 09 uses Thinking Process concepts (UDE audit, constraint identification check) as the diagnostic lens for ongoing TOC health checks."
+    },
+    {
+      "source": "article:07-performance-measures",
+      "target": "article:02-the-five-focusing-steps",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Article 07 explains why the Subordinate step (Step 3) is so difficult: every standard local efficiency measure actively punishes the idle non-constraint capacity that subordination requires."
+    },
+    {
+      "source": "article:05-drum-buffer-rope-manufacturing",
+      "target": "article:03-throughput-accounting",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "DBR's WIP reduction targets (50-80%) directly improve I (Inventory) in Throughput Accounting terms, and lead time compression increases T — the DBR implementation is validated by TA metrics."
+    },
+    {
+      "source": "article:06-distribution-and-supply-chain",
+      "target": "article:03-throughput-accounting",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The distribution solution's measured outcomes (30-50% inventory reduction, 99%+ service level) map directly to improvements in I and T in Throughput Accounting, connecting operational practice to financial logic."
+    },
+    {
+      "source": "article:05-drum-buffer-rope-manufacturing",
+      "target": "article:07-performance-measures",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "DBR explicitly requires abandoning machine utilization and labor efficiency measures for non-constraints; the performance measures article provides the theoretical justification for this operational requirement."
+    },
+    {
+      "source": "article:09-continuous-improvement",
+      "target": "article:05-drum-buffer-rope-manufacturing",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The TLS combined approach in article 09 positions DBR/TOC as the prioritization layer that guides where Lean and Six Sigma tools should be applied, making article 05 a prerequisite for understanding TLS."
+    },
+    {
+      "source": "article:04-critical-chain-project-management",
+      "target": "article:07-performance-measures",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "CCPM's adoption of buffer penetration as its primary leading indicator directly implements the performance measures hierarchy from article 07, replacing task-level percent-complete tracking with buffer-based DDP monitoring."
+    },
+    {
+      "source": "article:08-thinking-processes",
+      "target": "article:07-performance-measures",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "Undesirable Effects (UDEs) — the input to the Thinking Processes — are defined in article 07 as the diagnostic starting point for identifying measurement-driven dysfunctions before the TP tools are applied."
+    },
+    {
+      "source": "entity:throughput-accounting",
+      "target": "article:03-throughput-accounting",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The Throughput Accounting entity is the subject of article 03; the article provides the full definition and decision-making application of TA."
+    },
+    {
+      "source": "entity:drum-buffer-rope",
+      "target": "article:05-drum-buffer-rope-manufacturing",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "DBR is the central methodology documented in article 05."
+    },
+    {
+      "source": "entity:current-reality-tree",
+      "target": "article:08-thinking-processes",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The CRT is one of the five Thinking Process tools detailed in article 08."
+    },
+    {
+      "source": "entity:evaporating-cloud",
+      "target": "article:08-thinking-processes",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The Evaporating Cloud is one of the five Thinking Process tools detailed in article 08."
+    },
+    {
+      "source": "entity:viable-vision",
+      "target": "article:07-performance-measures",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The Viable Vision concept is introduced in article 07 as the strategic expression of Throughput Accounting priorities at the enterprise level."
+    },
+    {
+      "source": "entity:viable-vision",
+      "target": "article:03-throughput-accounting",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Viable Vision is only coherent through Throughput Accounting: the goal of annual profit equaling current annual sales requires maximizing T while holding OE and I flat — a TA-defined target."
+    },
+    {
+      "source": "entity:tls",
+      "target": "article:09-continuous-improvement",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "TLS (TOC+Lean+Six Sigma) is introduced in article 09 as the recommended combined continuous improvement approach."
+    },
+    {
+      "source": "entity:lean-jit",
+      "target": "article:05-drum-buffer-rope-manufacturing",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "Lean/JIT is directly compared to DBR in article 05 as an alternative pull-based WIP reduction methodology."
+    },
+    {
+      "source": "entity:mrp",
+      "target": "article:05-drum-buffer-rope-manufacturing",
+      "type": "contradicts",
+      "direction": "forward",
+      "weight": 0.9,
+      "description": "MRP's forecast-driven push logic is directly contradicted by DBR's consumption-driven pull logic; article 05 explicitly contrasts them as incompatible scheduling philosophies."
+    },
+    {
+      "source": "entity:six-sigma",
+      "target": "article:01-the-core-idea",
+      "type": "contradicts",
+      "direction": "forward",
+      "weight": 0.9,
+      "description": "Six Sigma's mandate to reduce variation everywhere contradicts TOC's core focus principle — improving non-constraints does not improve system performance and may create the illusion of progress while consuming resources."
+    },
+    {
+      "source": "entity:pareto-principle",
+      "target": "article:01-the-core-idea",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "The Core Idea uses the Pareto Principle as a stepping stone: it acknowledges the 80/20 rule but argues that interdependencies in real organizations collapse the ratio further to 0.1%/99.9%, justifying extreme focus on the single constraint."
+    },
+    {
+      "source": "entity:buffer-management",
+      "target": "article:04-critical-chain-project-management",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "Buffer management's green/yellow/red zone system is the primary project control mechanism in CCPM, detailed in article 04."
+    },
+    {
+      "source": "entity:buffer-management",
+      "target": "article:05-drum-buffer-rope-manufacturing",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "Buffer management applies identically in DBR manufacturing to monitor and respond to drum buffer penetration, detailed in article 05."
+    },
+    {
+      "source": "entity:buffer-management",
+      "target": "article:06-distribution-and-supply-chain",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "Buffer management is extended to distribution in article 06 with target inventory levels, penetration calculation, and red/black zone replenishment triggers."
+    },
+    {
+      "source": "entity:strategy-and-tactics-tree",
+      "target": "article:08-thinking-processes",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The S&T tree is described in article 08 as the organizational-level application of the Thinking Processes, using the same Why/How necessity logic at an enterprise scale."
+    },
+    {
+      "source": "entity:eliyahu-goldratt",
+      "target": "article:07-performance-measures",
+      "type": "authored_by",
+      "direction": "forward",
+      "weight": 0.6,
+      "description": "The quote 'Tell me how you measure me and I will tell you how I will behave' is attributed directly to Goldratt in article 07."
+    },
+    {
+      "source": "entity:eliyahu-goldratt",
+      "target": "entity:viable-vision",
+      "type": "authored_by",
+      "direction": "forward",
+      "weight": 0.6,
+      "description": "The Viable Vision concept is attributed to Goldratt in article 07."
+    },
+    {
+      "source": "entity:vendor-managed-inventory",
+      "target": "article:06-distribution-and-supply-chain",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "VMI is presented in article 06 as a supply chain structure that naturally aligns with TOC's replenishment model by giving the supplier visibility into actual consumption data."
+    },
+    {
+      "source": "article:06-distribution-and-supply-chain",
+      "target": "article:05-drum-buffer-rope-manufacturing",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Distribution's central-warehouse buffer strategy and consumption-based replenishment are direct extensions of DBR logic applied upstream: the central warehouse buffer plays the same role as the drum buffer, and frequent small replenishments replace the rope."
+    },
+    {
+      "source": "entity:the-goal",
+      "target": "article:01-the-core-idea",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The Goal is the founding narrative that introduces and exemplifies the core TOC idea of identifying and managing the system constraint."
+    },
+    {
+      "source": "entity:the-goal",
+      "target": "article:02-the-five-focusing-steps",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The Goal introduces the Five Focusing Steps through the Alex Rogo narrative, making it the primary exemplar of that framework."
+    },
+    {
+      "source": "entity:the-goal",
+      "target": "article:03-throughput-accounting",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The Goal introduces Throughput Accounting (T, I, OE) as part of its core narrative."
+    },
+    {
+      "source": "entity:critical-chain-book",
+      "target": "article:04-critical-chain-project-management",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The Critical Chain novel is the primary source introducing CCPM, Student Syndrome, and Parkinson's Law in project management."
+    },
+    {
+      "source": "entity:the-race",
+      "target": "article:05-drum-buffer-rope-manufacturing",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The Race is the companion text that explains Drum-Buffer-Rope more systematically, directly exemplifying the DBR article's content."
+    },
+    {
+      "source": "entity:its-not-luck",
+      "target": "article:10-strategy-marketing-sales",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "It's Not Luck introduces the Mafia Offer through the Alex Rogo narrative applying TP tools to a strategic marketing problem."
+    },
+    {
+      "source": "entity:its-not-luck",
+      "target": "article:08-thinking-processes",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "It's Not Luck demonstrates the application of Thinking Process tools (CRT, EC, FRT) in a business narrative context."
+    },
+    {
+      "source": "entity:necessary-but-not-sufficient",
+      "target": "article:12-toc-in-complex-environments",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "Necessary But Not Sufficient applies TOC to ERP/IT implementations, exemplifying TOC in complex technology-driven environments."
+    },
+    {
+      "source": "entity:velocity-book",
+      "target": "article:12-toc-in-complex-environments",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "Velocity applies TOC to government and large programs, directly exemplifying the government/military application discussed in the complex environments article."
+    },
+    {
+      "source": "article:TOC_Wiki",
+      "target": "entity:toc-handbook",
+      "type": "cites",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The TOC Wiki overview article explicitly states it is based on the Theory of Constraints Handbook edited by Cox and Schleier (McGraw-Hill, 2010)."
+    },
+    {
+      "source": "article:10-strategy-marketing-sales",
+      "target": "article:05-drum-buffer-rope-manufacturing",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "The Mafia Offer strategy explicitly relies on exploiting non-bottleneck capacity — a concept central to DBR manufacturing scheduling — to create near-zero marginal cost offerings."
+    },
+    {
+      "source": "article:10-strategy-marketing-sales",
+      "target": "article:08-thinking-processes",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "The TOC Strategy Process and S&T Tree deployment rely on Thinking Process tools, and It's Not Luck shows TP tools applied to the strategic marketing problem."
+    },
+    {
+      "source": "article:11-toc-in-services",
+      "target": "article:05-drum-buffer-rope-manufacturing",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "TOC in services explicitly maps DBR to software/IT delivery contexts: Drum = constraint skill, Buffer = WIP in front of constraint, Rope = WIP limit, adapting the manufacturing methodology."
+    },
+    {
+      "source": "article:11-toc-in-services",
+      "target": "article:08-thinking-processes",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "IT Service Management in the services article explicitly applies TP tools: CRT for root cause analysis in problem management and FRT to validate changes in change management."
+    },
+    {
+      "source": "article:12-toc-in-complex-environments",
+      "target": "article:04-critical-chain-project-management",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Multi-project and government applications extend CCPM concepts (buffer management, drum resource) to enterprise-wide and program-level contexts, building directly on CCPM."
+    },
+    {
+      "source": "article:13-implementation-change-management",
+      "target": "article:08-thinking-processes",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "The Six Layers of Resistance are resolved using specific TP tools (CRT, FRT, NBR, PRT, TT) in a structured sequence, making implementation directly dependent on Thinking Processes."
+    },
+    {
+      "source": "article:13-implementation-change-management",
+      "target": "article:07-performance-measures",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "The implementation article identifies that changing measurement systems (from local efficiency to T/I/OE) is a prerequisite for successful subordination, directly linking implementation to performance measures."
+    },
+    {
+      "source": "article:15-common-mistakes-gotchas",
+      "target": "article:02-the-five-focusing-steps",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "Most common mistakes map directly onto failures at specific steps of the Five Focusing Steps (elevating before exploiting = Step 3 skipped; inertia = Step 5 warning violated), making Gotchas a diagnostic layer on top of the Five Focusing Steps."
+    },
+    {
+      "source": "article:15-common-mistakes-gotchas",
+      "target": "article:03-throughput-accounting",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "The mistake of using cost accounting alongside Throughput Accounting is explicitly called out, reinforcing that full commitment to T/I/OE is required — a direct dependency on the TA article's framework."
+    },
+    {
+      "source": "claim:15-common-mistakes-gotchas:policy-constraint-harder-than-physical",
+      "target": "article:13-implementation-change-management",
+      "type": "builds_on",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "The claim that policy constraints require culture change aligns with the implementation article's finding that subordination fails without management changing the measurement system and CEO backing."
+    },
+    {
+      "source": "entity:st-tree",
+      "target": "article:13-implementation-change-management",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The S&T Tree is cited in the implementation article as the enterprise roadmap for TOC rollout, providing the structured 'how' for the implementation sequence."
+    },
+    {
+      "source": "entity:fever-chart",
+      "target": "article:04-critical-chain-project-management",
+      "type": "exemplifies",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The Fever Chart is a visualization tool for buffer penetration used in multi-project CCPM environments, directly exemplifying CCPM buffer management concepts in a multi-project context."
+    },
+    {
+      "source": "article:16-goldratt-reading-roadmap",
+      "target": "entity:eliyahu-goldratt",
+      "type": "authored_by",
+      "direction": "forward",
+      "weight": 0.6,
+      "description": "The reading roadmap is organized around Goldratt's works and biography, with all primary TOC texts authored by him."
+    },
+    {
+      "source": "article:16-goldratt-reading-roadmap",
+      "target": "entity:toc-handbook",
+      "type": "cites",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "The reading roadmap explicitly recommends the Theory of Constraints Handbook as the comprehensive academic reference beyond Goldratt's own novels."
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:core-framework",
+      "name": "Core Framework",
+      "description": "Core Framework (9 nodes)",
+      "nodeIds": [
+        "article:01-the-core-idea",
+        "article:02-the-five-focusing-steps",
+        "article:03-throughput-accounting",
+        "topic:core-framework",
+        "entity:throughput-accounting",
+        "entity:six-sigma",
+        "entity:pareto-principle",
+        "entity:the-goal",
+        "claim:02-policy-paradigm-constraints-most-neglected"
+      ]
+    },
+    {
+      "id": "layer:scheduling-and-manufacturing",
+      "name": "Scheduling and Manufacturing",
+      "description": "Scheduling and Manufacturing (16 nodes)",
+      "nodeIds": [
+        "article:04-critical-chain-project-management",
+        "article:05-drum-buffer-rope-manufacturing",
+        "article:06-distribution-and-supply-chain",
+        "topic:scheduling-and-manufacturing",
+        "entity:drum-buffer-rope",
+        "entity:lean-jit",
+        "entity:mrp",
+        "entity:buffer-management",
+        "entity:vendor-managed-inventory",
+        "entity:critical-chain-book",
+        "entity:the-race",
+        "entity:fever-chart",
+        "entity:critical-chain",
+        "entity:critical-path",
+        "entity:student-syndrome",
+        "entity:parkinsons-law"
+      ]
+    },
+    {
+      "id": "layer:measurement-and-improvement",
+      "name": "Measurement and Improvement",
+      "description": "Measurement and Improvement (11 nodes)",
+      "nodeIds": [
+        "article:07-performance-measures",
+        "article:08-thinking-processes",
+        "article:09-continuous-improvement",
+        "topic:measurement-and-improvement",
+        "entity:current-reality-tree",
+        "entity:evaporating-cloud",
+        "entity:viable-vision",
+        "entity:tls",
+        "entity:strategy-and-tactics-tree",
+        "entity:eliyahu-goldratt",
+        "entity:future-reality-tree"
+      ]
+    },
+    {
+      "id": "layer:strategy-and-application",
+      "name": "Strategy and Application",
+      "description": "Strategy and Application (19 nodes)",
+      "nodeIds": [
+        "article:10-strategy-marketing-sales",
+        "article:11-toc-in-services",
+        "article:12-toc-in-complex-environments",
+        "article:13-implementation-change-management",
+        "topic:strategy-and-application",
+        "entity:its-not-luck",
+        "entity:necessary-but-not-sufficient",
+        "entity:velocity-book",
+        "claim:15-common-mistakes-gotchas:policy-constraint-harder-than-physical",
+        "entity:st-tree",
+        "claim:10-strategy-marketing-sales:viable-vision-4-year-profit",
+        "claim:10-strategy-marketing-sales:mafia-offer-uses-non-bottleneck-capacity",
+        "claim:10-strategy-marketing-sales:toc-rejects-cost-plus-pricing",
+        "claim:11-toc-in-services:healthcare-throughput-increase",
+        "claim:11-toc-in-services:service-constraint-is-policy-not-resource",
+        "claim:12-toc-in-complex-environments:government-30-40-percent-reduction",
+        "claim:12-toc-in-complex-environments:pipeline-management-drum-resource",
+        "claim:13-implementation-change-management:buy-in-not-authority",
+        "claim:13-implementation-change-management:culture-change-2-3-years"
+      ]
+    },
+    {
+      "id": "layer:reference",
+      "name": "Reference",
+      "description": "Reference (10 nodes)",
+      "nodeIds": [
+        "article:14-glossary",
+        "article:15-common-mistakes-gotchas",
+        "article:16-goldratt-reading-roadmap",
+        "topic:reference",
+        "entity:prerequisite-tree",
+        "entity:transition-tree",
+        "entity:james-cox",
+        "entity:decisive-competitive-edge",
+        "claim:15-common-mistakes-gotchas:30-50-percent-from-exploit-subordinate",
+        "claim:15-common-mistakes-gotchas:inertia-becomes-constraint"
+      ]
+    },
+    {
+      "id": "layer:other",
+      "name": "Other",
+      "description": "Uncategorized nodes (25)",
+      "nodeIds": [
+        "article:TOC_Wiki",
+        "entity:simplified-dbr",
+        "claim:01-cost-world-vs-throughput-world",
+        "claim:01-bottleneck-hour-is-system-hour",
+        "claim:01-goal-is-money-not-quality",
+        "claim:02-idle-time-at-non-bottlenecks-is-desirable",
+        "claim:02-inertia-as-constraint",
+        "claim:03-direct-labor-not-truly-variable",
+        "claim:03-t-increase-has-unlimited-leverage",
+        "claim:04-student-syndrome-defeats-safety-time",
+        "claim:04-critical-chain-longer-than-critical-path",
+        "claim:05-dbr-reduces-wip-50-to-80-percent",
+        "claim:06-bullwhip-root-cause-is-forecast-batching",
+        "claim:06-distribution-paradox-overstock-and-stockout-simultaneous",
+        "claim:07-local-measures-drive-global-dysfunction",
+        "claim:07-throughput-per-constraint-unit-best-local-measure",
+        "claim:08-one-two-core-problems-cause-most-udes",
+        "claim:09-top-management-commitment-required-for-subordination",
+        "claim:09-tls-combined-approach",
+        "entity:the-choice",
+        "entity:toc-handbook",
+        "entity:goldratt-consulting",
+        "entity:efrat-goldratt-ashlag",
+        "entity:john-schleier",
+        "entity:alex-rogo"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "Core Framework",
+      "description": "Explore the Core Framework section (3 articles)",
+      "nodeIds": [
+        "article:01-the-core-idea",
+        "article:02-the-five-focusing-steps",
+        "article:03-throughput-accounting"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Scheduling and Manufacturing",
+      "description": "Explore the Scheduling and Manufacturing section (3 articles)",
+      "nodeIds": [
+        "article:04-critical-chain-project-management",
+        "article:05-drum-buffer-rope-manufacturing",
+        "article:06-distribution-and-supply-chain"
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Measurement and Improvement",
+      "description": "Explore the Measurement and Improvement section (3 articles)",
+      "nodeIds": [
+        "article:07-performance-measures",
+        "article:08-thinking-processes",
+        "article:09-continuous-improvement"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Strategy and Application",
+      "description": "Explore the Strategy and Application section (4 articles)",
+      "nodeIds": [
+        "article:10-strategy-marketing-sales",
+        "article:11-toc-in-services",
+        "article:12-toc-in-complex-environments"
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Reference",
+      "description": "Explore the Reference section (3 articles)",
+      "nodeIds": [
+        "article:14-glossary",
+        "article:15-common-mistakes-gotchas",
+        "article:16-goldratt-reading-roadmap"
+      ]
+    }
+  ]
+}
